@@ -1,6 +1,6 @@
 ## 1. 파티션 설정
 ### 파티션 생성
-fdisk를 사용해 3개의 파티션을 생성한다. 여기에서 sdx의 x는 디스크에 따라 달라진다.
+fdisk를 사용해 gpt 파티션 테이블을 설정 후 3개의 파티션을 생성한다. 여기에서 sdx의 x는 디스크에 따라 달라진다.
 ```
 $ fdisk /dev/sdx
 ```
@@ -8,7 +8,7 @@ $ fdisk /dev/sdx
 |----------    |------   |------   |---------   |
 |EFI System    |/boot    |51bMiB   |부트 파티션   |
 |Linux swap    |none     |512MiB   |스왑 파티션   |
-|Linux root    |/        |Remainder|루트 파티션|
+|Linux root    |/        |Remainder|루트 파티션   |
 
 ### 파티션 포맷
 보통 ext4를 사용하지만 부트 파티션은 전통적으로 ext2를 사용한다고 한다. 다른 것으로 해도 상관은 없다.
