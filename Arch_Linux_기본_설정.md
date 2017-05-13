@@ -41,16 +41,28 @@ $ rdate -s time.bora.net
 $ hwclock --localtime --systohc
 ```
 
-#### pacman 설정
+## pacman 설정
+#### 미러 우선순위 변경
+`/etc/pacman.d/mirrorlist`에서 자신의 지역에 해당되는 서버를 맨 위로 올린다.
 
-#### 인터넷 연결
-> $ systemctl start dhcpcd.service  
-> $ systemctl enable dhcpcd.service
+#### 컬러 활성화
+`/etc/pacman.conf`안의 옵션에서 Color의 주석을 제거한다.
 
-#### 계정
-- 계정 추가
-> $ useradd -m 계정명  
+## 인터넷 연결
+```
+$ systemctl start dhcpcd.service
+$ systemctl enable dhcpcd.service
+```
 
-- sudo 권한 추가  
-**/etc/sudoers** 에서 다음을 추가  
-> 계정명 ALL=(ALL) NOPASSWD: ALL
+## 사용자 계정
+#### 계정 추가
+```
+$ useradd -m 계정명
+```
+#### sudo 권한 추가
+`/etc/sudoers` 에서 다음을 추가한다. 주석에 예제가 있으니 참고하여 작성하면 된다.
+```
+계정명 ALL=(ALL) NOPASSWD: ALL
+```
+#### 패스워드 없이 로그인
+`/etc/passwd`에서 자신의 계정 오른쪽에 있는 x를 제거한다.
