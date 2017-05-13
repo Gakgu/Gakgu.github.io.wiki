@@ -40,7 +40,12 @@ swapon /dev/sdx2
 ```
 pacstrap /mnt base base-devel intel-ucode grub
 ```
-### 부팅 설정
-```
 ### 자동 마운트
+현재 디스크들의 마운트 상태를 저장한다.
+```
+genfstab -p /mnt >> /mnt/etc/fstab
+```
 ### 부트로더 설치
+```
+이부분 까먹음ㅋ 설치 안하면 부팅이 안됨
+```
