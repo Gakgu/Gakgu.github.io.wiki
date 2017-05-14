@@ -14,7 +14,7 @@ option|describe|
 
 #### 실행 파일 빌드
 ```
-gcc main.c -o main
+gcc 소스 -o 실행파일
 ```
 
 #### 정적 라이브러리 생성
