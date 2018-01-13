@@ -1,3 +1,6 @@
+### 0. 설치하기 전에
+여기에 있는 문서는 개인적으로 성공한 아치리눅스의 설치 방법이다. 기본적으로 UEFI 모드를 사용한다는 가정 하에 작성되어있으므로 BIOS를 사용하는 플렛폼과는 맞지 않다. 자세한 설명은 [아치리눅스 위키 인스톨 가이드](https://wiki.archlinux.org/index.php/Installation_guide_(%ED%95%9C%EA%B5%AD%EC%96%B4)#.EB.B6.80.ED.8A.B8_.EB.B0.A9.EC.8B.9D_.ED.99.95.EC.9D.B8)를 참고하길 바란다.
+
 ### 1. 파티션 생성
 fdisk를 사용해 gpt 파티션 테이블을 설정 후 3개의 파티션을 생성한다. 여기에서 sdx의 x는 디스크에 따라 달라진다.
 ```
@@ -10,10 +13,9 @@ $ fdisk /dev/sdx
 |Linux root    |/        |Remainder|루트 파티션   |
 
 ### 2. 파티션 포맷
-보통 ext4를 사용하지만 부트 파티션은 전통적으로 ext2를 사용한다고 한다. 다른 것으로 해도 상관은 없다.
+mkfs(Make File System) 명령어를 사용한다.
 ```
-$ mkfs.ext2 /dev/sdx1
-$ mkswap /dev/sdx2
+$ mkfs.fat -FAT32 /dev/sdx1
 $ mkfs.ext4 /dev/sdx3
 ```
 
@@ -25,22 +27,27 @@ $ mkdir /mnt/boot/
 $ mount /dev/sdx1 /mnt/boot/
 ```
 
-### 4. 스왑 파티션 활성화
+### 4. 스왑 파티션 생성 및 활성화
 ```
+$ mkswap /dev/sdx2
 $ swapon /dev/sdx2
 ```
 
 ### 5. 기본 패키지 설치
 필요한 패키지를 설치한다. 그 중에서 intel-ucode는 인텔 cpu를 사용하는 경우에만 설치한다.
 ```
-$ pacstrap /mnt base base-devel intel-ucode grub
+$ pacstrap /mnt base base-devel intel-ucode grub efibootmgr
 ```
+
 ### 6. 자동 마운트
 현재 디스크들의 마운트 상태를 저장한다.
 ```
-$ genfstab -p /mnt >> /mnt/etc/fstab
+$ genfstab -U /mnt >> /mnt/etc/fstab
 ```
+
 ### 7. 부트로더 설치
 ```
-이부분 까먹음ㅋ 설치 안하면 부팅이 안됨
+$ arch-chroot /mnt
+$ grub-install --target=x86_64-efi --efi-directory=esp_mount --bootloader-id=grub
+$ grub-mkconfig -o /boot/grub/grub.cfg
 ```
