@@ -8,7 +8,7 @@ Section "InputClass"
     Identifier "keyboard-all"                            
     Driver "evdev"                            
     Option "XkbLayout" "kr"                            
-    Option "XkbOptions" "caps:swapescape"                            
+    Option "XkbOptions" "ctrl:nocaps"                            
     MatchIsKeyboard "on"                            
 EndSection
 ```
