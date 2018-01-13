@@ -33,21 +33,27 @@ $ mkswap /dev/sdx2
 $ swapon /dev/sdx2
 ```
 
-### 5. 기본 패키지 설치
+### 5. Pacman 미러 서버 선택
+mirrorlist파일을 열고 Korea서버를 맨 위로 옮긴 뒤 저장한다.
+```
+$ vim /etc/pacman.d/mirrorlist
+```
+
+### 6. 기본 패키지 설치
 필요한 패키지를 설치한다. 그 중에서 intel-ucode는 인텔 cpu를 사용하는 경우에만 설치한다.
 ```
 $ pacstrap /mnt base base-devel intel-ucode grub efibootmgr
 ```
 
-### 6. 자동 마운트
+### 7. 자동 마운트
 현재 디스크들의 마운트 상태를 저장한다.
 ```
 $ genfstab -U /mnt >> /mnt/etc/fstab
 ```
 
-### 7. 부트로더 설치
+### 8. 부트로더 설치
 ```
 $ arch-chroot /mnt
-$ grub-install --target=x86_64-efi --efi-directory=esp_mount --bootloader-id=grub
+$ grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=grub
 $ grub-mkconfig -o /boot/grub/grub.cfg
 ```
