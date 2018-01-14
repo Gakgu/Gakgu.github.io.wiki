@@ -5,7 +5,7 @@
 i3의 변종으로 타일간 거리가 있다.
 
 ### 설치
-#### i3 설치
+#### i3wm 설치
 ```
 $ pacman -S i3-wm
 $ echo exec i3 >> ~/.xinitrc
