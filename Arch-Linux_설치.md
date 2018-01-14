@@ -100,3 +100,12 @@ $ echo gak_arch >> /etc/hostname
 ```
 $ passwd
 ```
+
+### 15. 사용자 계정
+##### 사용자 계정 추가
+`$ useradd -m 계정명`
+##### sudo 권한 추가
+`/etc/sudoers`에 다음 내용을 추가한다.
+> 계정명 ALL=(ALL) NOPASSWD: ALL
+##### 패스워드 제거
+`/etc/passwd`에서 자신의 계정 오른쪽에 있는 x를 제거한다.
