@@ -64,3 +64,39 @@ $ grub-mkconfig -o /boot/grub/grub.cfg
 $ exit
 $ reboot
 ```
+
+### 10. 인터넷 연결
+```
+$ systemctl start dhcpcd.service
+$ systemctl enable dhcpcd.service
+```
+
+### 11. 시간 설정
+```
+$ timedatectl set-ntp true
+$ ln -sf /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+$ hwclock --systohc
+```
+
+### 12. 지역 설정
+```
+$ vim /etc/locale.gen
+```
+다음 부분의 주석(#)을 지운 후 저장한다.
+> #ko_KR.UTF-8 UTF-8
+
+로케일을 생성하고 명시한다.
+```
+$ locale-gen
+$ echo LANG=ko_KR.UTF-8 >> /etc/locale.conf
+```
+
+### 13. HostName 설정
+```
+$ echo gak_arch >> /etc/hostname
+```
+
+### 14. root 패스워드 설정
+```
+$ passwd
+```
