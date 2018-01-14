@@ -30,13 +30,25 @@ echo startx >> ~/.bash_profile
 ```
 $ vim ~/.config/i3/config
 ```
-##### i3bar
-> bar {    
->     mode hide    
->     modifier none    
->     status_command tint2    
-> }
-#### gap 추가 (i3-gaps만 가능)
-> gaps inner 10    
-> gaps outer 10    
-> smart_gaps on
+##### font 변경
+```
+font consolas 12
+```
+##### i3bar를 tint2로 대체
+```
+bar {    
+    mode hide    
+    modifier none    
+    status_command tint2    
+}
+```
+##### gap 추가 (i3-gaps만 가능)
+```
+gaps inner 10    
+gaps outer 10    
+smart_gaps on
+```
+##### 자동 마우스 포커스 비활성화
+```
+focus_follows_mouse no
+```
