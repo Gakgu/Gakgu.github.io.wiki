@@ -52,3 +52,7 @@ smart_gaps on
 ```
 focus_follows_mouse no
 ```
+##### 키설정
+```
+bindsym $mod+button3 kill
+```
