@@ -10,6 +10,7 @@ $ pacman -S vim
 ```
 $ pacman -S git vim-molokai
 $ vim ~/.vimrc
+$ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ```
 [여기(.vimrc)](https://gist.github.com/Gakgu/5f73c30b8a2cccaeb5f7517f68fd8a76)에 있는 내용을 추가하고 저장한다.
 ##### 적용방법 1
