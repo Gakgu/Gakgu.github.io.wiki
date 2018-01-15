@@ -1,6 +1,19 @@
 # Docker란?
 반가상머신이다.
 
+# 설치
+```
+$ pacman -S docker
+$ systemctl start docker.service
+$ systemctl enable docker.service
+$ usermod -G docker 유저이름
+```
+
+# 아치리눅스 설치
+```
+$ docker pull archlinux/base
+```
+
 # 자주 쓰이는 명령어
 |command      |describe|
 |-------------|------|
