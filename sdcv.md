@@ -1,0 +1,14 @@
+# sdcv란?
+console version of StarDict의 줄임말로 터미널에서 사용 가능한 StarDict 기반의 사전이다.
+
+# 설치
+- sdcv 설치    
+```
+$ pacman -S sdcv
+```
+- 사전 설치    
+[여기](http://download.huzheng.org/ko/)에서 사전을 다운받는다.    
+```
+$ mkdir -p ~/.stardict/dic
+$ tar -xvf 사전 -C ~/.stardict/dic
+```
