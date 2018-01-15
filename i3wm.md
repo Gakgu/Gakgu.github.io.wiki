@@ -54,11 +54,11 @@ smart_gaps on
 focus_follows_mouse no
 ```
 ##### 키 설정
-기존 키 제거
+- 기존 키 제거
 ```
 bindsym $mod+Shift+q kill
 ```
-새로운 키 추가
+- 새로운 키 추가
 ```
 bindsym $mod+F4 kill
 bindsym $mod+button3 kill
