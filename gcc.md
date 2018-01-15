@@ -1,4 +1,7 @@
-## 자주 쓰이는 옵션
+# GCC란?
+GCC(GNU Compiler Collection)은 컴파일러 모음집으로 gcc, g++ 등이 포함되어 있다.
+
+# Option
 
 option|describe|
 ------|--------|
@@ -12,14 +15,16 @@ option|describe|
 -static||
 -dynamic||
 
-#### 실행 파일 빌드
+# example
+- 실행 파일 빌드
 ```
 gcc 소스 -o 실행파일
 ```
-
-#### 정적 라이브러리 생성
+- 정적 라이브러리 생성    
 ```
+$ gcc -c static1.c static2.c
+$ ar rscv libstatic.a static1.o static2.o
 ```
-#### 동적 라이브러리 생성
+- 동적 라이브러리 생성
 ```
 ```
