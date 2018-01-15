@@ -25,7 +25,7 @@ $ docker pull archlinux/base
 |docker search|이미지를 찾는다|
 |docker pull  |이미지를 다운받는다|
 |docker images|보유한 이미지 목록을 본다|
-|docker pa    |실행되고 있는 컨테이너 목록을 본다|
-|docker pa -a |보유한 컨테이너 목록을 본다|
+|docker ps    |실행되고 있는 컨테이너 목록을 본다|
+|docker ps -a |보유한 컨테이너 목록을 본다|
 |docker rm    |컨테이너를 삭제한다|
 |docker rmi   |이미지를 삭제한다|
