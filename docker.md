@@ -9,9 +9,12 @@ $ systemctl enable docker.service
 $ usermod -G docker 유저이름
 ```
 
-# 아치리눅스 설치
+# 아치리눅스 설치 및 접속
 ```
 $ docker pull archlinux/base
+$ docker create -ti -name arch --hostname docker archlinux/base /bin/bash
+$ docker start arch
+$ docker attach arch
 ```
 
 # 자주 쓰이는 명령어
