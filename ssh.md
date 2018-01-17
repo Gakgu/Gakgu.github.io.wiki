@@ -6,18 +6,18 @@ Secure Shell의 약자로 원격으로 다른 컴퓨터에 접속할 수 있게 
 pacman -S openssh
 ```
 
-# ssh 서버
+# 서버 구축
 ```
 $ systemctl start sshd.service
 $ systemctl enable sshd.service
 ```
 
-# ssh 클라이언트
+# 접속
 ```
 ssh -p 22 id@ip_addr
 ```
 
-# ssh 내부 명령어
+# 내부 명령어
 ### scp
 - 파일 보내기    
 ```
