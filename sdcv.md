@@ -12,3 +12,11 @@ $ pacman -S sdcv
 $ mkdir -p ~/.stardict/dic
 $ tar -xvf 사전 -C ~/.stardict/dic
 ```
+
+# sdcv 입력 없이 검색하기
+`~/.bashrc`에 다음을 추가
+```
+command_not_found_handle () {
+  sdcv $1
+}
+```
