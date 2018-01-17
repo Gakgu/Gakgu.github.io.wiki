@@ -10,14 +10,12 @@
 |.bash_history|~/|이때가지 터미널에 입력된 명령어 모음|
 
 # 개인설정
-- .bashrc
-```
-alias grep='grep --color=auto'
-cd ~/Desctop/
-```
+### .bashrc
+- grep 컬러    
+`alias grep='grep --color=auto'`    
+- 시작 위치    
+`cd ~/Desctop/`    
 
-- .bash_profile
-```
-export TERMINAL="alacritty'
-startx
-```
+### .bash_profile
+- 자동 startx    
+`startx`    
