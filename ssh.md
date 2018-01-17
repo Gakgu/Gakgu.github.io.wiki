@@ -16,3 +16,14 @@ $ systemctl enable sshd.service
 ```
 ssh -p 22 id@ip_addr
 ```
+
+# ssh 내부 명령어
+### scp
+- 파일 보내기    
+```
+$ scp File User@127.0.0.1:Directory
+```
+- 파일 받기    
+```
+$ scp User@127.0.0.1:File Directory
+```
