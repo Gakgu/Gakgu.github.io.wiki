@@ -23,7 +23,7 @@ gcc 소스 -o 실행파일
 - 정적 라이브러리 생성    
 ```
 $ gcc -c static1.c static2.c
-$ ar rscv libstatic.a static1.o static2.o
+$ ar -r libstatic.a static1.o static2.o
 ```
 - 동적 라이브러리 생성
 ```
