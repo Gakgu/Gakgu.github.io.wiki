@@ -20,3 +20,4 @@ command_not_found_handle () {
   sdcv $1
 }
 ```
+주의 - 이 방법은 버그가 있으므로 사용하지 않습니다.
