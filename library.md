@@ -2,15 +2,9 @@
 개발시 공통적으로 사용되는 기능들을 모듈화 한 파일들을 가리킨다.
 
 # 종류
-### windows
-- static library
-- dynamic link library
-- dynamic load library
 ### linux
 - 정적 라이브러리(static library)
 - 공유 라이브러리(shared library)
-  - dynamic link library
-  - dynamic load library
 
 # 확장자
 |OS|static extension|shared extension|
@@ -28,7 +22,7 @@ $ ar -rc libstatic.a A.o B.o C.o
 - shared library
 ```
 $ gcc -c -fPIC share.c
-$ gcc -shared libshare.so share.o
+$ gcc -shared -Wl,-soname,libshare.so -o libshare.so.x.x.x share.o
 ```
 
 # 공유 라이브러리 사용법
