@@ -8,7 +8,7 @@
 |Linux|정적 라이브러리(static library)|libXXX.a|공유 라이브러리(shared library)|libXXX.so|
 
 # 라이브러리 만들기
-### linux
+### gcc
 - static library
 ```
 $ gcc -c A.c B.c C.c
