@@ -28,6 +28,12 @@ $ gcc -c -fPIC share.c
 $ gcc -shared -Wl,-soname,libshare.so -o libshare.so.x.x.x share.o
 ```
 
+# 공유 라이브러리의 이름
+### linux
+- **soname**
+- **Major Number**
+- **Minor Number**
+
 # 공유 라이브러리 사용법
 ### linux
 - ld.so.conf 사용
