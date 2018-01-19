@@ -20,25 +20,34 @@
 - static library
 ```
 $ gcc -c A.c B.c C.c
-$ ar -rc libstatic.a A.o B.o C.o
+$ ar -rc libXXX.a A.o B.o C.o
 ```
 - shared library
 ```
-$ gcc -c -fPIC share.c
-$ gcc -shared -Wl,-soname,libshare.so -o libshare.so.x.x.x share.o
+$ gcc -c -fPIC XXX.c
+$ gcc -shared -Wl,-soname,libXXX.so -o libXXX.so.x.x.x XXX.o
 ```
 
 # 공유 라이브러리의 이름
 ### linux
-- **soname**
-- **Major Number**
-- **Minor Number**
-
+- **real name**    
+실제 라이브러리 이름이다. libXXX.so.major_version.minor_version와 같은 형식으로 작성된다.
+- **soname**    
+real name에서 마이너 버전을 제외한 이름이다. 라이브러리 적재시 soname으로 공유 라이브러리를 찾는다.
+- **major version**    
+이전 버전과 호환이 안될 경우 메이저 버전을 올린다.
+- **minor version**    
+이전 버전과 호환이 될 경우 마이너 버전을 올린다.
 # 공유 라이브러리 사용법
 ### linux
-- ld.so.conf 사용
-1. `/etc/ld.so.conf`에 공유 라이브러리가 있는 디렉토리를 추가한다.    
-2. `ldconfig`명령어를 사용한다.    
+- **symbolic link 만들기**    
+soname으로 된 심볼릭 링크를 만든다.
 ```
+$ ln -s libXXX.so.0.0 libXXX.so.0
+```
+- **라이브러리 디렉토리 추가하기**    
+`/etc/ld.so.conf`에 공유 라이브러리가 있는 디렉토리를 추가하고 `ldconfig`명령어를 사용한다.    
+```
+$ echo /usr/local/lib >> /etc/ld,so.conf
 $ ldconfig
 ```
