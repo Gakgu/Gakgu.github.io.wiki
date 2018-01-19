@@ -23,19 +23,24 @@ $ gcc -shared -Wl,-soname,libXXX.so -o libXXX.so.x.x.x XXX.o
 # 공유 라이브러리의 이름
 ### linux
 - **real name**    
-실제 라이브러리 이름이다. libXXX.so.major_version.minor_version와 같은 형식으로 작성된다.
+실제 라이브러리 이름이다. libXXX.so.major_version.minor_version.release_version과 같은 형식으로 작성된다.
 - **soname**    
 real name에서 마이너 버전을 제외한 이름이다. 라이브러리 적재시 soname으로 공유 라이브러리를 찾는다.
+- **linker name**    
+real name에서 lib와 .so 사이에 있는 이름을 말한다. 빌드시 링커 네임으로 라이브러리를 찾는다.
 - **major version**    
 이전 버전과 호환이 안될 경우 메이저 버전을 올린다.
 - **minor version**    
 이전 버전과 호환이 될 경우 마이너 버전을 올린다.
+- **release version**    
+배포 버전을 의미한다.
 # 공유 라이브러리 사용법
 ### linux
 - **symbolic link 만들기**    
-soname으로 된 심볼릭 링크를 만든다.
+soname으로 된 심볼릭 링크와 거기서 메이저 버전을 뺀 심볼릭 링크를 만든다.
 ```
-$ ln -s libXXX.so.0.0 libXXX.so.0
+$ ln -s libXXX.so.0.0.0 libXXX.so.0
+$ ln -s libXXX.so libXXX.so.0
 ```
 - **라이브러리 디렉토리 추가하기**    
 `/etc/ld.so.conf`에 공유 라이브러리가 있는 디렉토리를 추가하고 `ldconfig`명령어를 사용한다.    
