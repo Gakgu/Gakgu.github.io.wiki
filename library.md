@@ -8,13 +8,14 @@
 |Linux|정적 라이브러리(static library)|libXXX.a|공유 라이브러리(shared library)|libXXX.so|
 
 # 라이브러리 만들기
-### gcc
-- static library
+### 정적 라이브러리 만들기
+##### gcc
 ```
 $ gcc -c A.c B.c C.c
 $ ar -rc libXXX.a A.o B.o C.o
 ```
-- shared library
+### 공유 라이브러리 만들기
+##### gcc
 ```
 $ gcc -c -fPIC XXX.c
 $ gcc -shared -Wl,-soname,libXXX.so -o libXXX.so.x.x.x XXX.o
@@ -34,6 +35,7 @@ real name에서 lib와 .so 사이에 있는 이름을 말한다. 빌드시 링�
 이전 버전과 호환이 될 경우 마이너 버전을 올린다.
 - **release version**    
 배포 버전을 의미한다.
+
 # 공유 라이브러리 사용법
 ### linux
 - **symbolic link 만들기**    
