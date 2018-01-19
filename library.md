@@ -2,7 +2,7 @@
 개발시 공통적으로 사용되는 기능들을 모듈화 한 파일들을 가리킨다.
 
 # 종류
-|OS|정적 라이브러리 명칭|확장자|공유(동적) 라이브러리 명칭|확장자|
+|OS|라이브러리 명칭|확장자|라이브러리 명칭|확장자|
 |--|--|--|--|--|
 |Windows|정적 라이브러리(static library)|XXX.lib|동적 링크 라이브러리(dynamic-link library)|XXX.dll|
 |Linux|정적 라이브러리(static library)|libXXX.a|공유 라이브러리(shared library)|libXXX.so|
