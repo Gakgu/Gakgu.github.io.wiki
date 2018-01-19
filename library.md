@@ -2,7 +2,10 @@
 개발시 공통적으로 사용되는 기능들을 모듈화 한 파일들을 가리킨다.
 
 # 종류
-### linux
+### Windows
+- 정적 라이브러리(static library)
+- 동적 링크 라이브러리(dynamic-link library)
+### Linux
 - 정적 라이브러리(static library)
 - 공유 라이브러리(shared library)
 
