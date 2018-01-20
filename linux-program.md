@@ -8,7 +8,7 @@
 - tint2 - _패널_
 
 #### 보조 프로그램
-
+- [[alacritty|alacritty]] - _터미널 에뮬레이터_
 - chromium - _웹브라우저_  
 - [[dmenu2|dmenu2]] - _메뉴_
 - [[feh|feh]] - _이미지 뷰어_
