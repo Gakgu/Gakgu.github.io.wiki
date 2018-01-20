@@ -3,7 +3,8 @@
 #### 데스크탑 환경
 - [[x window(xorg, xorg-server, xorg-xinit)|x window]]
 - [[i3wm|i3wm]] - _윈도우 매니저_
-- pcmanfm - _파일 매니저_
+- pcmanfm - _Gui 기반 파일 매니저_
+- ranger - _Consol 기반 파일 매니저_
 - tint2 - _패널_
 
 #### 보조 프로그램
