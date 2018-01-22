@@ -1,12 +1,15 @@
 # autotools란?
 Makefiles를 만드는 GNU build system이다.
 
-# 구성
+# 상세
+### 도구
 - **automake**    
 Makefile.am으로 Makefile.in을 생성하는 프로그램
 - **autoconf**    
 configure.am을 만드는 프로그램
 - **libtool**    
+
+### 자주 쓰이는 옵션
 
 # Makefile 만들기
 1. 프로젝트 디렉토리에 최상위 Makefile.am을 작성
