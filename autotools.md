@@ -1,5 +1,5 @@
-# autotools란?
-Makefiles를 만드는 GNU build system이다.
+# Autotools란?
+Makefile을 만들 수 있게 도와주는 GNU build system이다.
 
 # 구성
 - **automake**    
@@ -49,16 +49,19 @@ $ make install
 |option|detail|
 |------|------|
 |--prefix=_DIRECTORY_|지정한 디렉토리에 설치한다.|
-# 기타 작성해야 하는 문서들
-- **INSTALL**
-- **NEWS**
-- **README**
-- **ChangeLog**
-- **TODO**
-- **AUTHORS**
-- **README**
-발전방향
-**
 
 # Makefile.am 문법
+- 최상위 디렉토리에 있는 Makefile.am
+
+|grammar|detail|
+|--|--|
+|SUBDIRS = lib src|지정한 디렉토리에 설치한다.|
+- 하위 디렉토리에 있는 Makefile.am
+
+|grammar|detail|
+|--|--|
+|SUBDIRS = _src lib ..._|지정한 디렉토리에서 Makefile.am을 조사하고 |
+
 # configure.ac 문법
+|grammar|detail|
+|AM_INIT_AUTOMAKE(zardoz, 1.0)||
