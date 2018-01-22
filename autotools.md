@@ -21,14 +21,10 @@ $ vim src/Makefile.am
 ```
 $ autoscan
 ```
-4. configure.scan을 configure.ac로 이름 변경
+4. configure.scan을 편집하고 configure.ac로 이름 변경
 ```
-mv configure.scan configure.ac
-```
-5. configure.ac에서 다음을 편집 및 추가
-```
-AC_INIT(hello, 1.0, gakgu@google.com)
-AM_INIT_AUTOMAKE(hello, 1.0)
+$ vim configure.scan
+$ mv configure.scan configure.ac
 ```
 6. 다음 3가지 프로그램을 사용한다.
 ```
@@ -42,4 +38,10 @@ $ automake --foreign --add-missing --copy
 $ ./configure
 $ make
 $ make install
+```
+
+-----------------------------------------
+```
+AC_INIT(hello, 1.0, gakgu@google.com)
+AM_INIT_AUTOMAKE(hello, 1.0)
 ```
