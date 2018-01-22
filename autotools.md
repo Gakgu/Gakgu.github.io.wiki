@@ -44,6 +44,11 @@ $ ./configure
 $ make
 $ make install
 ```
+- configure 옵션
+
+|option|detail|
+|------|------|
+|--prefix=_DIRECTORY_|지정한 디렉토리에 설치한다.|
 # 기타 작성해야 하는 문서들
 - **INSTALL**
 - **NEWS**
@@ -54,3 +59,6 @@ $ make install
 - **README**
 발전방향
 **
+
+# Makefile.am 문법
+# configure.ac 문법
