@@ -19,3 +19,9 @@
 ### .bash_profile
 - 자동 startx    
 `startx`    
+
+# 명령어 응용
+|command|detail|
+|-------|------|
+|$ grep -rin 'string' directory|디렉토리의 파일 내 문자열 검색|
+|$ sed 's/abc/def/' _file_ > _file2_|abc를 def로 치환(substitute)한다. 같은 이름의 파일로는 저장할 수 없다.|
