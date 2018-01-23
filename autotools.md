@@ -23,7 +23,8 @@ $ autoscan
 $ mv configure.scan configure.ac
 $ vim configure.ac
 ```
-**3. configure 생성**
+**3. configure 생성**    
+아래에서 `libtoolize`는 공유 라이브러리가 있을 때에만 사용한다.
 ```
 $ aclocal
 $ autoheader
@@ -31,6 +32,13 @@ $ libtoolize
 $ autoconf
 $ automake --foreign --add-missing --copy
 ```
+**4. 설치**
+```
+$ ./configure
+$ make
+$ make install
+```
+**※ 명령어 옵션**    
 - automake 옵션
 
 |option|detail|
@@ -38,13 +46,6 @@ $ automake --foreign --add-missing --copy
 |--foreign|기타 표준 문서들을 작성하지 않아도 된다.|
 |--add-missing|누락된 표준 패키지 파일을 추가시켜준다.|
 |--copy|--add-missing과 함께 사용되며 누락된 표준 패키지 파일을 복사한다. (default is symlink)|
-
-**4. 설치**
-```
-$ ./configure
-$ make
-$ make install
-```
 - configure 옵션
 
 |option|detail|
