@@ -58,10 +58,12 @@ $ make install
 |SUBDIRS = _src lib ..._|지정한 디렉토리에서 Makefile.am 조사한다.|
 |bin_PROGRAMS = _target_|생성할 binary 파일의 이름을 정한다.|
 |_target_\_SOURCES = _main.cpp src.cpp ..._|컴파일할 소스들을 지정한다.|
+|_target_\_CPPFLAGS = _flags_|g++ 옵션을 추가한다.|
+|_target_\_LDADD = $(builddir)/../lib/libmoney.la||
 |lib_LIBRARIES = _libXXX.a_|생성할 정적 라이브러리를 지정한다.|
-|_libXXX_\_a_SOURCES = _source1 source2 ..._|정적 라이브러리를 만들 소스를 지정한다.|
-|lib_LIBRARIES = _libXXX.la_|생성할 공유 라이브러리를 지정한다.|
-|_libXXX_\_a_SOURCES = _source1 source2 ..._|공유 라이브러리를 만들 소스를 지정한다.|
+|_libXXX_\_a_SOURCES = _source1 source2 ..._|정적 라이브러리를 구성할 소스를 지정한다.|
+|lib_LTLIBRARIES = _libXXX.la_|생성할 공유 라이브러리를 지정한다.|
+|_libXXX_\_la_SOURCES = _source1 source2 ..._|공유 라이브러리를 구성할 소스를 지정한다.|
 
 # configure.ac 문법
 |grammar|detail|
