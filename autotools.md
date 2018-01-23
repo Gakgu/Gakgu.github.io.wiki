@@ -54,14 +54,25 @@ $ make install
 - 최상위 디렉토리에 있는 Makefile.am
 
 |grammar|detail|
-|--|--|
-|SUBDIRS = lib src|지정한 디렉토리에 설치한다.|
+|-------|------|
+|SUBDIRS = _src lib ..._|지정한 디렉토리에서 Makefile.am 조사한다.|
 - 하위 디렉토리에 있는 Makefile.am
 
 |grammar|detail|
-|--|--|
-|SUBDIRS = _src lib ..._|지정한 디렉토리에서 Makefile.am을 조사하고 |
+|-------|------|
+|bin_PROGRAMS = _target_|생성할 binary 파일의 이름을 정한다.|
+|_target_\_SOURCES = _main.cpp src.cpp ..._|컴파일할 소스들을 지정한다.|
+|lib_LIBRARIES = _libXXX.a_|생성할 정적 라이브러리를 지정한다.|
+|_libXXX_\_a_SOURCES = _source1 source2 ..._|정적 라이브러리를 만들 소스를 지정한다.|
+|lib_LIBRARIES = _libXXX.la_|생성할 공유 라이브러리를 지정한다.|
+|_libXXX_\_a_SOURCES = _source1 source2 ..._|공유 라이브러리를 만들 소스를 지정한다.|
 
 # configure.ac 문법
 |grammar|detail|
-|AM_INIT_AUTOMAKE(zardoz, 1.0)||
+|-------|------|
+|AC_INIT(_target_, _version_, _e-mail_)|기본 정보|
+|AM_INIT_AUTOMAKE(_target_, _version_)|automake를 사용하기 위한 정보|
+|AC_PROG_CC|gcc가 있는지 확인한다.|
+|AC_PROG_CXX|g++이 있는지 확인한다.|
+|AC_PROG_RANLIB|ranlib가 있는지 확인한다. 정적 라이브러리를 만들 때 필요하다.|
+|AC_PROG_LIBTOOL|libtool이 있는지 확인한다. 공유 라이브러리를 만들 때 필요하다.|
