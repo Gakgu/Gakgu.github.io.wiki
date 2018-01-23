@@ -27,6 +27,7 @@ $ vim configure.ac
 ```
 $ aclocal
 $ autoheader
+$ libtoolize
 $ autoconf
 $ automake --foreign --add-missing --copy
 ```
@@ -51,15 +52,10 @@ $ make install
 |--prefix=_DIRECTORY_|지정한 디렉토리에 설치한다.|
 
 # Makefile.am 문법
-- 최상위 디렉토리에 있는 Makefile.am
 
 |grammar|detail|
 |-------|------|
 |SUBDIRS = _src lib ..._|지정한 디렉토리에서 Makefile.am 조사한다.|
-- 하위 디렉토리에 있는 Makefile.am
-
-|grammar|detail|
-|-------|------|
 |bin_PROGRAMS = _target_|생성할 binary 파일의 이름을 정한다.|
 |_target_\_SOURCES = _main.cpp src.cpp ..._|컴파일할 소스들을 지정한다.|
 |lib_LIBRARIES = _libXXX.a_|생성할 정적 라이브러리를 지정한다.|
