@@ -89,7 +89,7 @@ $ make install
 |grammar|detail|
 |-------|------|
 |AC_INIT(_target_, _version_, _e-mail_)|기본 정보|
-|AM_INIT_AUTOMAKE(_target_, _version_)|automake를 사용하기 위한 정보|
+|AM_INIT_AUTOMAKE|automake를 사용한다.|
 |AC_PROG_CC|gcc가 있는지 확인한다.|
 |AC_PROG_CXX|g++이 있는지 확인한다.|
 |AC_PROG_RANLIB|ranlib가 있는지 확인한다. 정적 라이브러리를 만들 때 필요하다.|
