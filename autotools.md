@@ -83,7 +83,6 @@ $ make install
 |_target_\_CPPFLAGS = _-W -Wall_|g++ flags를 추가한다.|
 |_target_\_LDADD = _$(top_builddir)/lib/libXXX.X_|라이브러리를 추가한다.|
 |_target_\_LDFLAGS = _-L$(top_builddir)/lib_|라이브러리 디렉토리를 추가한다.|
-|_INCLUDES_ = _-I(top_builddir)/include_|헤더파일 디렉토리를 추가한다.|
 
 # configure.ac 문법
 |grammar|detail|
