@@ -47,6 +47,6 @@ $ ln -s libXXX.so libXXX.so.0
 - **라이브러리 디렉토리 추가하기**    
 `/etc/ld.so.conf`에 공유 라이브러리가 있는 디렉토리를 추가하고 `ldconfig`명령어를 사용한다.    
 ```
-$ echo /usr/local/lib >> /etc/ld,so.conf
+$ echo /usr/local/lib >> /etc/ld.so.conf
 $ ldconfig
 ```
