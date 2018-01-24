@@ -86,7 +86,7 @@ $ make install
 # configure.ac 문법
 |grammar|detail|
 |-------|------|
-|AC_INIT(_target_, _version_, _e-mail_)|기본 정보|
+|AC_INIT(_target_, _version_, _e-mail_)|반드시 기입해야 하는 기본 정보이다.|
 |AM_INIT_AUTOMAKE|automake를 사용한다.|
 |AC_PROG_CC|gcc가 있는지 확인한다.|
 |AC_PROG_CXX|g++이 있는지 확인한다.|
