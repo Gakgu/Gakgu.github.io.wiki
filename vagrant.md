@@ -18,8 +18,14 @@ $ vagrant up
 가상 머신을 설치하거나 실행한다.
 
 - **vagrant ssh**    
-ssh를 사용하여 가상머신으로 접속한다. (default Id, Passward, Port = vagrant, vagrant, 2222)    
-`Vagrantfile`에서 포트를 지정할 수 있다.
+ssh를 사용하여 가상머신으로 접속한다.
+    - **default Id**    
+vagrant
+    - **default Passward**    
+vagrant
+    - **default Port**    
+2222
+    - `Vagrantfile`을 수정하여 포트를 변경할 수 있다.
 ```
 config.vm.network :forwarded_port, host: 2222, guest: 22
 ```
