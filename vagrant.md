@@ -14,11 +14,12 @@ $ vagrant up
 ※ 예제로 쓰인 `jhcook/macos-sierra`는 USB2.0 오류가 있다. 설정에서 체크해제한 후 사용하자.
 
 # 가상 머신 관리
-- **vagrant ssh**
+- **vagrant up**    
+가상 머신을 설치하거나 실행한다.
 
-ssh를 사용하여 가상머신으로 접속한다.
+- **vagrant ssh**    
+ssh를 사용하여 가상머신으로 접속한다. (default Id, Passward, Port = vagrant, vagrant, 2222)    
+`Vagrantfile`에서 포트를 지정할 수 있다.
 ```
-default port     : 2222
-default id       : vagrant
-default passward : vagrant
+config.vm.network :forwarded_port, host: 2222, guest: 22
 ```
