@@ -11,8 +11,15 @@ $ qmake -project
 |variable|detail|
 |------|------|
 |TEMPLATE|프로젝트 파일의 타입을 정의한다. app, lib, subdirs을 선택할 수 있다.|
-|HEADERS|헤더 파일을 정의한다.|
-|SOURCES|소스 파일을 정의한다.|
-|TARGET|실행파일의 이름을 정의한다. 생략시 프로젝트|
+|DEFINES|-D와 같다.|
+|HEADERS|헤더 파일을 지정한다.|
+|SOURCES|소스 파일을 지정한다.|
+|TARGET|실행파일의 이름을 정의한다. 생략시 프로젝트 파일의 이름이 붙는다.|
 |LIBS|라이브러리와 라이브러리 디렉토리를 지정한다. -L과 -l 옵션을 사용한다.|
 |INCLUDEPATH|헤더파일이 들어있는 디렉토리를 추가한다.|
+|DESTDIR|실행 파일이 설치될 디렉토리를 정의한다. ex) = ../bin|
+|DEPENDPATH|의존성을 검사할 디렉토리를 정의한다.|
+|MOC_DIR|moc파일들이 생성될 디렉토리를 정의한다.|
+|SUBDIRS|재귀적으로 .pro 파일을 검색할 하위 디렉토리를 지정한다.|
+|FORMS|.ui 파일을 지정한다.|
+|RESOURCES|.qrc 파일을 지정한다.|
