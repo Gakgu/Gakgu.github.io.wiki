@@ -10,9 +10,15 @@ $ mv /boot/EFI/BOOT/grub_x64.efi /boot/EFI/BOOT/bootx64.efi
 ```
 
 # Host Arch Linux
+## 호스트 모듈 설치
+```
+$ pacman -S virtualbox-host-modules-arch
+```
 ## 모듈 로드
-- 수동 로드
-- 자동 로드
+```
+$ modprobe vboxdrv
+```
+※ 에러가 난다면 커널과 모듈의 버전이 일치하는지 확인한다.
 ## vagrant 사용
 ```
 $ pacman -S vagrant
