@@ -8,9 +8,10 @@ $ pacman -S vagrant
 # 가상 머신 작성
 [공식 홈페이지](https://www.vagrantup.com/)에서 해당되는 박스를 검색하고 설치한다.   
 ```
-$ vagrant init gobadiah/macos-sierra
+$ vagrant init jhcook/macos-sierra
 $ vagrant up
 ```
+※ 예제로 쓰인 `jhcook/macos-sierra`는 USB2.0 오류가 있다. 설정에서 체크해제한 후 사용하자.
 
 # 가상 머신 관리
 - **vagrant ssh**
