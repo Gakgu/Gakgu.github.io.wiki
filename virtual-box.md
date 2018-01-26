@@ -22,6 +22,6 @@ $ pacman -S vagrant
 
 example) Mac OS 설치
 ```
-$ vagrant init AndrewDryga/vagrant-box-osx
+$ vagrant init gobadiah/macos-sierra
 $ vagrant up
 ```
