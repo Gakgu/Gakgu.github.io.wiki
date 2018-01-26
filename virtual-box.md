@@ -18,8 +18,9 @@ $ mv /boot/EFI/BOOT/grub_x64.efi /boot/EFI/BOOT/bootx64.efi
 $ pacman -S vagrant
 ```
 1. vagrant 설치
-2. [공식 홈페이지](https://www.vagrantup.com/)에서 해당되는 박스를 검색하고 설치한다.    
-example Mac OS
+2. [공식 홈페이지](https://www.vagrantup.com/)에서 해당되는 박스를 검색하고 설치한다.   
+
+example) Mac OS 설치
 ```
 $ vagrant init AndrewDryga/vagrant-box-osx
 $ vagrant up
