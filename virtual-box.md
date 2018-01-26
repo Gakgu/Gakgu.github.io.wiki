@@ -19,15 +19,5 @@ $ pacman -S virtualbox-host-modules-arch
 $ modprobe vboxdrv
 ```
 ※ 에러가 난다면 커널과 모듈의 버전이 일치하는지 확인한다.
-## vagrant 사용
-```
-$ pacman -S vagrant
-```
-1. vagrant 설치
-2. [공식 홈페이지](https://www.vagrantup.com/)에서 해당되는 박스를 검색하고 설치한다.   
-
-example) Mac OS 설치
-```
-$ vagrant init gobadiah/macos-sierra
-$ vagrant up
-```
+## 머신 설치
+[[vagrant|vagrant]]을 사용한다.
