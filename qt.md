@@ -33,3 +33,11 @@ $ qmake -project
 |SUBDIRS|재귀적으로 .pro 파일을 검색할 하위 디렉토리를 지정한다.|
 |FORMS|.ui 파일을 지정한다.|
 |RESOURCES|.qrc 파일을 지정한다.|
+
+# 문제 해결
+- qmake가 안되는 경우    
+환경 변수에 추가한다.
+```
+PATH=/usr/local/Callar/qt/x.x.x/bin:$PATH
+export PATH
+```
