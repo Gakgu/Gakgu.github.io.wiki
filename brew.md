@@ -16,8 +16,7 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 - 설치한 패키지의 최신버전을 설치    
 `$ brew upgrade <패키지>`
 - 설치한 패키지 목록    
-`$ brew list`
-`$ brew ls`
+`$ brew list` or `$ brew ls`
 - Homebrew 업데이트    
 `$ brew update`
 - 시스템 문제 확인    
