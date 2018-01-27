@@ -8,7 +8,7 @@ pacman -S qt qtcreator
 ```
 ### Mac OS
 ```
-brew install qt5 Caskroom/cask/qt-creator
+brew install qt Caskroom/cask/qt-creator
 ```
 
 ## 프로젝트 파일(.pro) 작성
