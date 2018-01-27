@@ -29,3 +29,7 @@ $ grep -rin [string] [directory]
 ```
 $ sed 's/abc/def/' [file1] > [file2]
 ```
+- 하위 디렉토리의 파일 트리 보기
+```
+$ tree -L 1
+```
