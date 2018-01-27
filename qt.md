@@ -1,6 +1,16 @@
 # qt란?
 크로스 플랫폼 GUI 프레임워크이다.
 
+# 설치
+### Arch Linux
+```
+pacman -S qt qtcreator
+```
+### Mac OS
+```
+brew install qt5 Caskroom/cask/qt-creator
+```
+
 ## 프로젝트 파일(.pro) 작성
 - **프로젝트 파일 초안 생성**
 ```
