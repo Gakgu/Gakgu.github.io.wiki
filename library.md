@@ -40,6 +40,8 @@ real name에서 lib와 .so 사이에 있는 이름을 말한다. 빌드시 링�
 ### Mac
 - **install name**    
 라이브러리 적재시 install name으로 다이나믹 라이브러리를 찾는다. soname과 달리 절대 경로가 포함되어 있다.
+- **identification name**    
+?????
 
 # 의존성(dependency) 확인
 ### linux
@@ -67,7 +69,11 @@ $ ldconfig
 ```
 ### mac
 - **install_name_tool 사용하기**
-    - 변수    
+    - **변수**    
 @executable_path - 실행 파일이 포함되어 있는 디렉토리의 절대경로    
 @loader_path -    
-@rpath - 
+@rpath -
+    - **실행파일에 적재된 라이브러리의 install name 변경하기**    
+install_name_tool -change <old_install_name> <new_install_name> <executable>
+    - **다이나믹 라이브러리의 identification name 변경하기**    
+install_name_tool -id <old_install_name> < new_install_name>
