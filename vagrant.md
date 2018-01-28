@@ -29,3 +29,6 @@ vagrant
 ```
 config.vm.network :forwarded_port, host: 2222, guest: 22
 ```
+
+- **vagrant snapshot list/save/restore/push/pop**    
+스넵샷을 사용한다.
