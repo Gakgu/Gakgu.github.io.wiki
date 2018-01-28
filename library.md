@@ -6,6 +6,7 @@
 |--|--|--|--|--|
 |Windows|정적 라이브러리(static library)|XXX.lib|동적 링크 라이브러리(dynamic-link library)|XXX.dll|
 |Linux|정적 라이브러리(static library)|libXXX.a|공유 라이브러리(shared library)|libXXX.so|
+|Mac|정적 라이브러리(static library)|libXXX.a|다이나믹 라이브러리(dynamic library|libXXX.dylib|
 
 # 라이브러리 만들기
 ### 정적 라이브러리 만들기
@@ -36,7 +37,21 @@ real name에서 lib와 .so 사이에 있는 이름을 말한다. 빌드시 링�
 - **release version**    
 배포 버전을 의미한다.
 
-# 공유 라이브러리 사용법
+### Mac
+- **install name**    
+라이브러리 적재시 install name으로 다이나믹 라이브러리를 찾는다. soname과 달리 절대 경로가 포함되어 있다.
+
+# 의존성(dependency) 확인
+### linux
+```
+$ ldd FILE
+```
+
+### Mac
+```
+$ otool -L FILE
+```
+# 라이브러리 사용법
 ### linux
 - **symbolic link 만들기**    
 soname으로 된 심볼릭 링크와 거기서 메이저 버전을 뺀 심볼릭 링크를 만든다.
@@ -44,9 +59,15 @@ soname으로 된 심볼릭 링크와 거기서 메이저 버전을 뺀 심볼릭
 $ ln -s libXXX.so.0.0.0 libXXX.so.0
 $ ln -s libXXX.so libXXX.so.0
 ```
-- **라이브러리 디렉토리 추가하기**    
+- **적재할 공유 라이브러리 인식**    
 `/etc/ld.so.conf`에 공유 라이브러리가 있는 디렉토리를 추가하고 `ldconfig`명령어를 사용한다.    
 ```
 $ echo /usr/local/lib >> /etc/ld.so.conf
 $ ldconfig
 ```
+### mac
+- **install_name_tool 사용하기**
+    - 변수    
+@executable_path - 실행 파일이 포함되어 있는 디렉토리의 절대경로    
+@loader_path -    
+@rpath - 
