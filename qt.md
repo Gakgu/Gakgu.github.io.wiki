@@ -38,6 +38,10 @@ $ qmake -project
 - qmake가 안되는 경우    
 환경 변수에 추가한다.
 ```
-PATH=/usr/local/Callar/qt/x.x.x/bin:$PATH
-export PATH
+$ PATH=/usr/local/Cellar/qt/x.x.x/bin:$PATH
+$ export PATH
+```
+- mysql driver 추가
+```
+$ cp "/Applications/Qt Creator.app/Contents/PlugIns/sqldrivers/libqsqlmysql.dylib" /usr/local/Cellar/qt/x.x.x/plugins/sqldrivers/libqsqlmysql.dylib
 ```
