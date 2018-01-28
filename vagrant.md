@@ -14,8 +14,8 @@ $ vagrant up
 ※ 예제로 쓰인 `jhcook/macos-sierra`는 USB2.0 오류가 있다. 설정에서 체크해제한 후 사용하자.
 
 # 가상 머신 관리
-- **vagrant up**    
-가상 머신을 설치하거나 실행한다.
+- **vagrant up/halt**    
+가상 머신을 설치하거나 실행/종료한다.
 
 - **vagrant ssh**    
 ssh를 사용하여 가상머신으로 접속한다.
