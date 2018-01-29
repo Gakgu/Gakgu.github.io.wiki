@@ -25,3 +25,8 @@ $ modprobe vboxdrv
 # 문제 해결
 - 전체화면으로 바꾸면 검은 화면만 보일 경우    
 설정 -> 사용자 인터페이스 -> 작은 도구 모음 -> 전체화면/심리스 모드에서 보이기 체크해제
+
+- Mac os Sierra 시리얼 생성    
+```
+$ VBoxManage setextradata "VM머신 이름" "VBoxInternal/Devices/efi/0/Config/DmiSystemSerial" "string:C17FGR2MDHJF"
+```
