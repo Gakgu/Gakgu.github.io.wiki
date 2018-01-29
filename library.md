@@ -43,7 +43,7 @@ real name에서 lib와 .so 사이에 있는 이름을 말한다. 빌드시 링�
 - **identification name**    
 ?????
 
-# 의존성(dependency) 확인
+# 라이브러리 의존 정보
 ### linux
 ```
 $ ldd FILE
@@ -53,6 +53,7 @@ $ ldd FILE
 ```
 $ otool -L FILE
 ```
+
 # 라이브러리 사용법
 ### linux
 - **symbolic link 만들기**    
@@ -70,10 +71,17 @@ $ ldconfig
 ### mac
 - **install_name_tool 사용하기**
     - **변수**    
-@executable_path - 실행 파일이 포함되어 있는 디렉토리의 절대경로    
-@loader_path -    
-@rpath -
+@executable_path - 실행 파일이 포함되어 있는 디렉토리의 절대 경로    
+@loader_path - 로드한 파일의 디렉토리 절대 경로    
+@rpath - 2개 이상의 경로를 가질 수 있는 사용자(?)지정 경로
     - **실행파일에 적재된 라이브러리의 install name 변경하기**    
-install_name_tool -change <old_install_name> <new_install_name> <executable>
-    - **다이나믹 라이브러리의 identification name 변경하기**    
-install_name_tool -id <old_install_name> < new_install_name>
+`$ install_name_tool -change <old_install_name> <new_install_name> <executable>`
+   - **다이나믹 라이브러리의 identification name 변경하기**    
+`$ install_name_tool -id <old_install_name> < new_install_name>`
+- **otool 사용하기**
+  - **의존성 확인**    
+`$ otool -L 파일`
+  - **rpath 확인**    
+`$ otool -l 파일 | grep -A 2 RPATH`
+  - **install name 확인**    
+`$ otool -D 파일`
