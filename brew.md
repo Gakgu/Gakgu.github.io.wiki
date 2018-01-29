@@ -9,6 +9,8 @@ $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/maste
 # 사용법
 - 패키지 설치    
 `$ brew install <패키지>`
+- 패키지 설치 옵션 확인
+`$ brew options <패키지>`
 - 패키지 삭제    
 `$ brew remove <패키지>`
 - 패키지 정보    
