@@ -13,6 +13,11 @@ pacman -S pkg-config
 헤더 파일을 찾는다.(gcc의 -I 옵션)
 #### --libs 패키지    
 라이브러리 파일을 찾는다. (gcc의 -l 옵션)
+### 사용 예(gtest의 헤더파일경로, 공유 라이브러리 찾기)
+```
+$ pkg-config --list-all | grep gtest
+$ pkg-config --cflags --libs gtest
+```
 
 # GCC와의 연동 예제
 ```
