@@ -27,7 +27,9 @@ TEST_F(테스트 픽스쳐 클래스, 테스트) {
 - Test Fixtures의 약자로 여러 테스트에 사용되는 데이터를 공유할 때 사용한다.
 ### Test Fixture Class
 - `::testing::Test` 클래스에서 상속받는다.
-- SetUp(), TearDown()
+- SetUp() 사용
+- TearDown()를 사용해야만 하는 경우
+  - 예외를 처리할 때
 - 테스트에 노출시킬 맴버는 public 또는 protected로 작성한다.
 
 # 호출
