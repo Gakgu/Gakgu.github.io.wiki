@@ -1,15 +1,15 @@
 # gtest란?
 구글에서 제공하는 C++ 테스트 프레임워크이다.
 
-# 헤더, 라이브러리
-- header    
+# 구성
+- **header**    
 `#include <gtest/gtest.h>`
-- library    
+- **library**    
 `libgtest.so`    
 `libgtest_main.so`
 
 # 작성
-### TEST() 메크로
+### TEST() Macro
 ```
 TEST(테스트 케이스, 테스트) {
   ...
@@ -18,8 +18,17 @@ TEST(테스트 케이스, 테스트) {
 - 테스트 케이스의 이름은 중복될 수 있다.
 - 테스트 전체 이름은 `테스트 케이스.테스트`로 구성된다.
 
-### TEST_F() 메크로
-Test Fixtures의 약자로 여러 테스트에 사용되는 데이터를 공유할 때 사용한다.
+### TEST_F() Macro
+```
+TEST_F(테스트 픽스쳐 클래스, 테스트) {
+  ...
+}
+```
+- Test Fixtures의 약자로 여러 테스트에 사용되는 데이터를 공유할 때 사용한다.
+### Test Fixture Class
+- `::testing::Test` 클래스에서 상속받는다.
+- SetUp(), TearDown()
+- 테스트에 노출시킬 맴버는 public 또는 protected로 작성한다.
 
 # 호출
 - **메인함수를 직접 작성하는 방법**
