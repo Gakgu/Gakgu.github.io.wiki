@@ -30,4 +30,8 @@ path path::preferred_separator;
 
 // path 더하기
 path_1 = path_2 / path_3;
+
+// 파일 검색
+for(directory_entry &x : directory_iterator([경로]))
+  x.path().~~~~;
 ```
