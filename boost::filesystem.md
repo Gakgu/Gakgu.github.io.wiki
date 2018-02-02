@@ -18,6 +18,9 @@ using boost::filesystem::
 // 파일 이름
 path path::filename();
 
+// 파일 확장자 (.까지)
+path path::extension();
+
 // 현재 디렉토리
 path initial_path();
 
