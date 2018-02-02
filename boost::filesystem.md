@@ -15,6 +15,9 @@ C++의 boost 프로젝트 안에 포함되어 있는 파일 시스템 관련 라
 ```
 using boost::filesystem::
 
+// 파일 이름
+path path::filename();
+
 // 현재 디렉토리
 path initial_path();
 
