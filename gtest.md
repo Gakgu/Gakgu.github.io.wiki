@@ -44,6 +44,11 @@ int main(int argc, char **argv)
 - **gtest_main 라이브러리를 사용하는 방법**    
 `libgtest_main.so`를 링크한 후 메인함수 없이 실행하면 된다.
 
+- **특정 테스트 케이스만 호출하는 방법**
+```
+$ [test_bin] --gtest_filter=[테스트케이스].[테스트]
+```
+
 # 함수
 ### ASSERT, EXPECT 차이
 - ASSERT - 테스트 바로 중단
