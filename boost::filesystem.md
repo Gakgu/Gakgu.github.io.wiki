@@ -33,8 +33,16 @@ path path::preferred_separator;
 
 // path 더하기
 path_1 = path_2 / path_3;
-
-// 파일 검색
+```
+- **함수**
+```
+// 디렉토리 안의 파일 겸색
 for(directory_entry &x : directory_iterator([경로]))
   x.path().~~~~;
+
+// 파일 존재 확인
+bool exists(path &p);
+
+// 디렉토리 여부 확인
+bool is_directory(path &p);
 ```
