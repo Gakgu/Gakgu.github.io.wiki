@@ -2,6 +2,7 @@
 GUI 환경에서 텍스트 명령을 사용할 수 있게 해주는 프로그램이다.
 
 ### 종류
+[[alacritty|alacritty]]    
 [[termite|termite]]
 
 ### Prompt 설정
