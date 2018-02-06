@@ -23,3 +23,10 @@ vim 내에서 다음과 같은 명령을 입력한다
 ```
 $ vim +PluginInstall +qall
 ```
+
+#### ETC
+- vim-markdown-preview 적용 방법
+```
+sudo pacman -S npm curl xdg-utils nodejs
+sudo npm -g install instant-markdown-d
+```
