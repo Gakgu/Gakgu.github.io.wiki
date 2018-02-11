@@ -1,3 +1,5 @@
+<img src="gakgu.png">
+
 - Language
   - Common
     - [[abbreviation|abbreviation]]
