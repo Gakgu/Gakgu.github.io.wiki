@@ -15,7 +15,7 @@
 - [[gtest|gtest]]
 - [[pkg config|pkg config]]
 - [[qt|qt]]
-- [[RTTI|RTTI]]
+- [[rtti|rtti]]
 - [[virtual function|virtual function]]
 
 ## OS
