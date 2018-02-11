@@ -49,7 +49,7 @@
 **dbms**
 - [[mariadb|mariadb]]
 
-**Virtual Machine**
+**virtual machine**
 - [[docker|docker]]
 - [[virtual box|virtual box]]
   - [[vagrant|vagrant]]
