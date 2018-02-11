@@ -11,6 +11,9 @@
     - [[embedded python in cc|embedded python in cc]]
     - [[RTTI|RTTI]]
     - [[virtual function|virtual function]]
+
+---
+
 - OS
   - Linux/Unix
     - [[arch linux|arch linux]]
@@ -47,5 +50,8 @@
     - [[yaourt|yaourt]]
   - Mac
     - [[brew|brew]]
+
+---
+
 - etc
   - [[linux program list|linux program list]]
