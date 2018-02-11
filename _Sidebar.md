@@ -4,7 +4,7 @@
     - [[library|library]]
   - C++
     - [[boost::filesystem|boost::filesystem]]
-    - [[embedded python in c|embedded python in c]]
+    - [[embedded python in c|embedded python in cc]]
     - [[RTTI|RTTI]]
     - [[virtual function|virtual function]]
 - OS
