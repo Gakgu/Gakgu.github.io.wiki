@@ -3,20 +3,23 @@
 ## Language
 **common**
 - [[abbreviation|abbreviation]]
-- [[library|library]]
 
 **c++**
-- [[autotools|autotools]]
+- [[rtti|rtti]]
+- [[virtual function|virtual function]]
+
+**[[library|library]]**
 - [[boost::filesystem|boost::filesystem]]
 - [[embedded python in cc|embedded python in cc]]
+- [[gtest|gtest]]
+- [[qt|qt]]
+
+**tools**
+- [[autotools|autotools]]
 - [[gcc|gcc]]
 - [[gdb|gdb]]
 - [[git|git]]
-- [[gtest|gtest]]
 - [[pkg config|pkg config]]
-- [[qt|qt]]
-- [[rtti|rtti]]
-- [[virtual function|virtual function]]
 
 ## OS
 **linux/unix**
