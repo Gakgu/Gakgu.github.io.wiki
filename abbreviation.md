@@ -4,6 +4,9 @@ application programming interface
 **cin / cout**    
 c in / c out
 
+**dbms**    
+database management system
+
 **dest**    
 destination
 
