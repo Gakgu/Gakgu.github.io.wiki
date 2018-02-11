@@ -1,7 +1,5 @@
 <img src="gakgu.png">
 
----
-
 ## Language
 ###### Common
 - [[abbreviation|abbreviation]]
@@ -18,8 +16,6 @@
 - [[qt|qt]]
 - [[RTTI|RTTI]]
 - [[virtual function|virtual function]]
-
----
 
 ## OS
 ###### Linux/Unix
@@ -47,8 +43,6 @@
 
 ###### Mac
 - [[brew|brew]]
-
----
 
 ## etc
 ###### DBMS
