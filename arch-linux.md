@@ -109,3 +109,10 @@ $ passwd
 > 계정명 ALL=(ALL) NOPASSWD: ALL
 ##### 패스워드 제거
 `/etc/passwd`에서 자신의 계정 오른쪽에 있는 x를 제거한다.
+
+### 16. alsamixer 디폴트 카드&디바이스 선택 (확실하지 않음)
+`/usr/share/alsa/alsa.conf`에서 다음에 있는 숫자를 고친다.
+```
+defaults.ctl.card 0
+defaults.pcm.card 0
+```
