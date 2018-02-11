@@ -33,7 +33,6 @@
     - [[feh|feh]]
     - [[i3wm|i3wm]]
     - [[kramdown|kramdown]]
-    - [[mariadb|mariadb]]
     - [[nimf|nimf]]
     - [[ntfs 3g|ntfs 3g]]
     - [[ranger|ranger]]
@@ -45,8 +44,6 @@
       - [[termite|termite]]
     - [[ufw|ufw]]
     - [[vim|vim]]
-    - [[virtual box|virtual box]]
-      - [[vagrant|vagrant]]
     - [[x window|x window]]
 
   - ##### Mac
@@ -56,3 +53,6 @@
 
 - ### etc
   - [[linux program list|linux program list]]
+  - [[mariadb|mariadb]]
+  - [[virtual box|virtual box]]
+    - [[vagrant|vagrant]]
