@@ -5,6 +5,8 @@
   - C++
     - [[boost::filesystem|boost::filesystem]]
     - [[embedded python in c|embedded python in c]]
+    - [[RTTI|RTTI]]
+    - [[virtual function|virtual function]]
 - OS
   - Linux/Unix
     - [[arch linux|arch linux]]
