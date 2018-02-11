@@ -2,11 +2,11 @@
 
 ---
 
-- Language
-  - Common
+- ### Language
+  - ##### Common
     - [[abbreviation|abbreviation]]
     - [[library|library]]
-  - C++
+  - ##### C++
     - [[boost::filesystem|boost::filesystem]]
     - [[embedded python in cc|embedded python in cc]]
     - [[RTTI|RTTI]]
@@ -14,8 +14,8 @@
 
 ---
 
-- OS
-  - Linux/Unix
+- ### OS
+  - ##### Linux/Unix
     - [[arch linux|arch linux]]
     - [[ar|ar]]
     - [[alacritty|alacritty]]
@@ -48,10 +48,10 @@
     - [[virtual box|virtual box]]
     - [[x window|x window]]
     - [[yaourt|yaourt]]
-  - Mac
+  - ##### Mac
     - [[brew|brew]]
 
 ---
 
-- etc
+- ### etc
   - [[linux program list|linux program list]]
