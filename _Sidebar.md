@@ -6,7 +6,7 @@
     - [[boost::filesystem|boost::filesystem]]
     - [[embedded python in c|embedded python in c]]
 - OS
-  - linux
+  - Linux/Unix
     - [[arch linux|arch linux]]
     - [[ar|ar]]
     - [[alacritty|alacritty]]
