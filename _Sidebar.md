@@ -4,6 +4,7 @@
 **Common**
 - [[abbreviation|abbreviation]]
 - [[library|library]]
+
 **C++**
 - [[autotools|autotools]]
 - [[boost::filesystem|boost::filesystem]]
@@ -47,9 +48,11 @@
 ## etc
 **DBMS**
 - [[mariadb|mariadb]]
+
 **Virtual Machine**
 - [[docker|docker]]
 - [[virtual box|virtual box]]
   - [[vagrant|vagrant]]
+
 **etc**
 - [[linux program list|linux program list]]
