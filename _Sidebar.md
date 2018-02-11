@@ -1,10 +1,10 @@
 <img src="gakgu.png">
 
 ## Language
-###### Common
+**Common**
 - [[abbreviation|abbreviation]]
 - [[library|library]]
-###### C++
+**C++**
 - [[autotools|autotools]]
 - [[boost::filesystem|boost::filesystem]]
 - [[embedded python in cc|embedded python in cc]]
@@ -18,7 +18,7 @@
 - [[virtual function|virtual function]]
 
 ## OS
-###### Linux/Unix
+**Linux/Unix**
 - [[arch linux|arch linux]]
   - [[pacman|pacman]]
   - [[yaourt|yaourt]]
@@ -41,15 +41,15 @@
 - [[vim|vim]]
 - [[x window|x window]]
 
-###### Mac
+**Mac**
 - [[brew|brew]]
 
 ## etc
-###### DBMS
+**DBMS**
 - [[mariadb|mariadb]]
-###### Virtual Machine
+**Virtual Machine**
 - [[docker|docker]]
 - [[virtual box|virtual box]]
   - [[vagrant|vagrant]]
-###### etc
+**etc**
 - [[linux program list|linux program list]]
