@@ -5,14 +5,13 @@
 - [[abbreviation|abbreviation]]
 
 **c++**
+- [[library|library]]
+  - [[boost::filesystem|boost::filesystem]]
+  - [[embedded python in cc|embedded python in cc]]
+  - [[gtest|gtest]]
+  - [[qt|qt]]
 - [[rtti|rtti]]
 - [[virtual function|virtual function]]
-
-**[[library|library]]**
-- [[boost::filesystem|boost::filesystem]]
-- [[embedded python in cc|embedded python in cc]]
-- [[gtest|gtest]]
-- [[qt|qt]]
 
 **tools**
 - [[autotools|autotools]]
