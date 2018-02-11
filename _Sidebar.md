@@ -1,4 +1,4 @@
-<img src="gakgu.bmp" width="280px" height="90px" align="center">
+<img src="gakgu.png">
 
 - Language
   - Common
