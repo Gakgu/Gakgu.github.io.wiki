@@ -1,6 +1,7 @@
 - Language
-  - [[abbreviation|abbreviation]]
-  - [[library|library]]
+  - Common
+    - [[abbreviation|abbreviation]]
+    - [[library|library]]
   - C++
     - [[boost::filesystem|boost::filesystem]]
     - [[embedded python in c|embedded python in c]]
