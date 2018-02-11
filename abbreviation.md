@@ -7,6 +7,9 @@ c in / c out
 **dest**    
 destination
 
+**gnu**    
+gnu's not unix
+
 **src**    
 source
 
@@ -14,4 +17,4 @@ source
 string
 
 **stdio**    
-standard input output
+standard input/output
