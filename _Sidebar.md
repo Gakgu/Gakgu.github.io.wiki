@@ -29,7 +29,7 @@
     - [[ar|ar]]
     - [[bash|bash]]
     - [[dmenu2|dmenu2]]
-    - [[docker|docker]]
+
     - [[feh|feh]]
     - [[i3wm|i3wm]]
     - [[kramdown|kramdown]]
@@ -51,8 +51,12 @@
 
 ---
 
-- ### etc
-  - [[linux program list|linux program list]]
-  - [[mariadb|mariadb]]
-  - [[virtual box|virtual box]]
-    - [[vagrant|vagrant]]
+# etc
+##### DBMS
+- [[mariadb|mariadb]]
+  - ##### Virtual Machine
+    - [[docker|docker]]
+    - [[virtual box|virtual box]]
+      - [[vagrant|vagrant]]
+  - #### etc
+    - [[linux program list|linux program list]]
