@@ -1,20 +1,9 @@
 # 기본 타입
-### 정수형
-- short
-- int
-- long
 
-### 실수형
-- float
-- double
-- long double
-### 문자형
-- char
-
-### 나열형
-- enum
-
-# 고정 크기 타입
-`stdin.h`에 정의된 타입
-```
-```
+|type|16bit system|32bit system|64bit system|
+|----|-----|-----|-----|
+|char|1|1|1|
+|short|2|2|2|
+|int|2|4|4|
+|long|4|4|8|
+|long long|사용 x|8|8 이상|
