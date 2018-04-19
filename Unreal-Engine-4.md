@@ -1,0 +1,45 @@
+# 새로운 모듈 추가
+- **Visual Studio**에서    
+`MyProjectName.Build.cs`에서 `PublicDependencyModuleNames.AddRange(...)`에 모듈을 추가    
+- **Unreal Engien4**에서    
+파일 -> Visual Studio 프로젝트 새로고침
+
+# Overlap 이벤트 생성
+- **헤더파일**에서
+```
+UFUNCTION()
+void BeginOverlap(UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult &SweepResult);
+```
+- **소스파일**에서
+```
+MyClass::MyClass()
+{
+  OnComponentBeginOverlap.AddDynamic(this, &MyClass::BeginOverlap);
+}
+
+void MyClass::BeginOverlap(UPrimitiveComponent* OverlappedComponent, class AActor* OtherActor, class UPrimitiveComponent* OtherComp, int32 OtherBodyIndex, bool bFromSweep, const FHitResult &SweepResult)
+{
+  // ...
+}
+```
+
+# Tick()과 Destroy()
+안전한 객체의 파괴를 위해서는 Destroy()가 실행된 객체가 Tick()을 실행하는 일이 없어야 한다.
+```
+bDestroy = fasle;
+DestroyFromTick(){ bDestroy = true; }
+
+void MyClass::Tick(){
+  if(bDestroy == true){
+    Destroy();
+    return;
+  }
+  // ...
+}
+```
+
+# Pointer로 된 언리얼 클래스 객체 접근 방법
+```
+MyClass* myclass;
+MyClass* can_access_myclass = Cast<MyClass>(myclass);
+```
