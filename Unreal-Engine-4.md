@@ -5,6 +5,7 @@
 파일 -> Visual Studio 프로젝트 새로고침
 
 # Overlap 이벤트 생성
+형식은 `primitivecomponent.h` 참고
 - **헤더파일**에서
 ```
 UFUNCTION()
