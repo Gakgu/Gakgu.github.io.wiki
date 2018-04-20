@@ -20,3 +20,8 @@ $ git init
 ```
 $ git clone 주소
 ```
+- 이전 커밋으로 되돌아가기
+```
+$ git checkout -- *
+$ git clean -df
+```
