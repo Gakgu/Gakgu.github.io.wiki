@@ -44,3 +44,19 @@ void MyClass::Tick(){
 MyClass* myclass;
 MyClass* can_access_myclass = Cast<MyClass>(myclass);
 ```
+
+# 월드 안의 오브젝트 얻기
+```
+template<typename FindObjectType>
+FORCEINLINE FindObjectType* FindObjectName(FString name)
+{
+  for (TActorIterator<FindObjectType> ActorItr(GetWorld()); ActorItr; ++ActorItr)
+  {
+    if (ActorItr->GetName() == name)
+    {
+      return *ActorItr;
+    }
+  }
+  return nullptr;
+}
+```
