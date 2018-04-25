@@ -48,7 +48,7 @@ MyClass* can_access_myclass = Cast<MyClass>(myclass);
 # 월드 안의 오브젝트 얻기
 ```
 template<typename FindObjectType>
-FORCEINLINE FindObjectType* FindObjectName(FString name)
+FORCEINLINE FindObjectType* YOURCLASS::FindObjectName(FString name)
 {
   for (TActorIterator<FindObjectType> ActorItr(GetWorld()); ActorItr; ++ActorItr)
   {
@@ -64,11 +64,11 @@ FORCEINLINE FindObjectType* FindObjectName(FString name)
 # 액터의 컴포넌트 얻기
 ```
 template <typename ClassType>
-ClassType* GetComponent()
+ClassType* YOURCLASS::GetComponentByActor(AActor* actor)
 {
-  TArray<Classtype*> Comps;
+  TArray<ClassType*> Comps;
 
-  GetComponents(Comps);
+  actor->GetComponents(Comps);
   if (Comps.Num() > 0)
     return Comps[0];
 
