@@ -60,3 +60,18 @@ FORCEINLINE FindObjectType* FindObjectName(FString name)
   return nullptr;
 }
 ```
+
+# 액터의 컴포넌트 얻기
+```
+template <typename ClassType>
+ClassType* GetComponent()
+{
+  TArray<Classtype*> Comps;
+
+  GetComponents(Comps);
+  if (Comps.Num() > 0)
+    return Comps[0];
+
+  return nullptr;
+}
+```
