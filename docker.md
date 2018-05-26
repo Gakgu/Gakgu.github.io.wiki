@@ -47,4 +47,5 @@ docker create -e DISPLAY=$DISPLAY -ti --name arch --hostname docker archlinux/ba
 2. 컨테이너 안에서 DISPLAY변수를 (호스트pc의 ip주소):(xming의 display 번호) 으로 설정한다.
 ```
 $ export DISPLAY=121.111.111.111:0
+3. xming에서 no access controll을 체크한다.
 ```
