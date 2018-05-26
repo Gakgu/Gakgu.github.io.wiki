@@ -12,7 +12,7 @@ $ usermod -G docker 유저이름
 # 아치리눅스 설치 및 접속
 ```
 $ docker pull archlinux/base
-$ docker create -v 호스트디렉토리:게스트디렉토리 -p 3182 -ti -name arch --hostname docker archlinux/base /bin/bash
+$ docker create -v 호스트디렉토리:게스트디렉토리 -p 3182 -ti --name arch --hostname docker archlinux/base /bin/bash
 $ docker start arch
 $ docker attach arch
 ```
@@ -38,3 +38,13 @@ $ docker attach arch
 2. putty로 접속한다. 디폴트 아이디와 비밀번호는 다음과 같다.
 - id     : docker
 - passwd : tcuser
+
+# boot2docker에서 gui 띄우기
+1. 도커 컨테이너 생성할 때 DISPLAY 변수를 공유한다.
+```
+docker create -e DISPLAY=$DISPLAY -ti --name arch --hostname docker archlinux/base /bin/bash
+```
+2. 컨테이너 안에서 DISPLAY변수를 (호스트pc의 ip주소):(xming의 display 번호) 으로 설정한다.
+```
+$ export DISPLAY=121.111.111.111:0
+```
