@@ -32,3 +32,9 @@ $ docker attach arch
 |docker ps -a |보유한 컨테이너 목록을 본다|
 |docker rm    |컨테이너를 삭제한다|
 |docker rmi   |이미지를 삭제한다|
+
+# boot2docker를 ssh로 접속하기
+1. VirtualBox의 도커 머신에서 네트워크 설정 -> 고급-> 포트포워딩에서 host ip에 적힌 127.0.0.1을 지우고 포트 번호를 확인한다.
+2. putty로 접속한다. 디폴트 아이디와 비밀번호는 다음과 같다.
+- id     : docker
+- passwd : tcuser
