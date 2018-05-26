@@ -12,7 +12,7 @@ $ usermod -G docker 유저이름
 # 아치리눅스 설치 및 접속
 ```
 $ docker pull archlinux/base
-$ docker create -v 호스트디렉토리:게스트디렉토리 -p 3182 -ti --name arch --hostname docker archlinux/base /bin/bash
+$ docker create -v 호스트공유폴더:게스트공유폴더 -ti --name arch --hostname docker archlinux/base /bin/bash
 $ docker start arch
 $ docker attach arch
 ```
@@ -40,12 +40,11 @@ $ docker attach arch
 - passwd : tcuser
 
 # boot2docker에서 gui 띄우기
-1. 도커 컨테이너 생성할 때 DISPLAY 변수를 공유한다.
+- host(windows)에서    
+xming을 실행할 때 no access controll을 체크
+
+- docker container에서    
+호스트 운영체제가 가지고 있는 ip주소와 xming의 디스플레이 숫자를 다음과 같이 입력한다.
 ```
-docker create -e DISPLAY=$DISPLAY -ti --name arch --hostname docker archlinux/base /bin/bash
-```
-2. 컨테이너 안에서 DISPLAY변수를 (호스트pc의 ip주소):(xming의 display 번호) 으로 설정한다.
-```
-$ export DISPLAY=121.111.111.111:0
-3. xming에서 no access controll을 체크한다.
+$ export DISPLAY=121.140.109.92:0
 ```
