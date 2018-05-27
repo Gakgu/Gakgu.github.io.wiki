@@ -12,7 +12,7 @@ $ usermod -G docker 유저이름
 # 아치리눅스 설치 및 접속
 ```
 $ docker pull archlinux/base
-$ docker create -v 호스트공유폴더:게스트공유폴더 -ti --name arch --hostname docker archlinux/base /bin/bash
+$ docker create -v /c/Users/gakgu/Documents/DockerSharedDir:/home -ti --name arch --hostname arch archlinux/base /bin /bash
 $ docker start arch
 $ docker attach arch
 ```
