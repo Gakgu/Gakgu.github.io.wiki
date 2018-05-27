@@ -48,3 +48,14 @@ xming을 실행할 때 no access controll을 체크
 ```
 $ export DISPLAY=121.140.109.92:0
 ```
+
+# docker push하기
+1. 도커 허브에서 레포지터리를 생성한다.
+2. 터미널에서 로그인한다.
+```
+$ docker login
+```
+3. 푸쉬
+```
+$ docker push gakgu/arch
+```
