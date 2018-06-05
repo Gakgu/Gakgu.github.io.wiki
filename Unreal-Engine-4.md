@@ -1,3 +1,9 @@
+# 외부 라이브러리(dll, lib) 등록
+`MyProject.Build.cs`에서 다음과 같이 추가
+```
+PublicAdditionalLibraries.Add(@"C:/Program Files/Microsoft SDKs/Kinect\v2.0_1409/Lib\x64/kinect20.lib");
+```
+
 # 새로운 모듈 추가
 - **Visual Studio**에서    
 `MyProjectName.Build.cs`에서 `PublicDependencyModuleNames.AddRange(...)`에 모듈을 추가    
