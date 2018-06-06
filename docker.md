@@ -59,3 +59,5 @@ $ docker login
 ```
 $ docker push gakgu/arch
 ```
+
+# Dockerfile 명령어
