@@ -84,5 +84,5 @@ ClassType* YOURCLASS::GetComponentByActor(AActor* actor)
 
 # 메터리얼 알파 채널 사용
 
-마스크모드 -> 오파시티
+블랜드모드 -> Masked
 알파값을 오파시티 마스크로 연결
