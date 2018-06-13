@@ -1,8 +1,3 @@
-# 설치
-## python
-공식 홈페이지에서 설치
-## pip
-
 # pip 미러 서버 이용하기
 pip 설정 파일을 수정한다.
 ## pip 설정 파일 경로
@@ -10,7 +5,7 @@ pip 설정 파일을 수정한다.
 `%APPDATA%\pip\pip.ini`
 - linux    
 `~/.pip/pip.conf`
-## 수정할 내용
+## 수정(생성)할 내용
 ```
 [global]
 index-url=http://ftp.daumkakao.com/pypi/simple
