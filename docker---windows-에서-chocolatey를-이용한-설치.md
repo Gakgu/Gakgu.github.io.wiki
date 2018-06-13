@@ -12,3 +12,4 @@
 ```
 > docker-machine env --shell powershell dev | iex
 ```
+5. docker 사용
