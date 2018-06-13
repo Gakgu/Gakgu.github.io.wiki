@@ -1,6 +1,6 @@
 # pip 미러 서버 이용하기
 pip 설정 파일을 수정한다.
-## pip 설정 파일 경로
+## 설정 파일 경로
 - windows    
 `%APPDATA%\pip\pip.ini`
 - linux    
