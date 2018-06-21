@@ -24,6 +24,11 @@ vim 내에서 다음과 같은 명령을 입력한다
 $ vim +PluginInstall +qall
 ```
 
+#### Vundle 윈도우에서 설치하기
+```
+> git clone https://github.com/VundleVim/Vundle.vim.git C:\Users\아이디\.vim\bundle\Vundle.vim
+```
+
 #### ETC
 - vim-markdown-preview 적용 방법
 ```
