@@ -21,9 +21,15 @@ extern "C"
 }
 ```
 mycpp.dll 만들기
+- gcc
 ```
 g++ -c -fPIC mycpp.cpp -o mycpp.o
 g++ -shared -Wl,-soname,libmycpp.a -o mycpp.dll  mycpp.o
+```
+- Visual Studio
+```
+dll과 파이썬의 비트(32 or 64)를 맞춤
+속성 -> 일반 -> 구성형식 -> dll로 변경 -> 빌드
 ```
 ~.py 파일 작성
 ```
