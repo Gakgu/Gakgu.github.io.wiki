@@ -12,6 +12,11 @@ index-url=http://ftp.daumkakao.com/pypi/simple
 trusted-host=ftp.daumkakao.com
 ```
 
+## 이전 파일 리인스톨
+```
+pip install --force-reinstall pyqt5==5.9.1
+```
+
 # C++ 소스 불러오기 예제
 mycpp.cpp 작성
 ```
