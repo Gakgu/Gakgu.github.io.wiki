@@ -12,7 +12,7 @@ index-url=http://ftp.daumkakao.com/pypi/simple
 trusted-host=ftp.daumkakao.com
 ```
 
-## 이전 파일 리인스톨
+## 패키지 버전 교체
 ```
 pip install --force-reinstall pyqt5==5.9.1
 ```
