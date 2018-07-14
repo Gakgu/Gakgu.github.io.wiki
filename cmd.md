@@ -1,4 +1,4 @@
-# 한국 지역에서 폰트 추가
+# Consolas 폰트 추가
 ## 윈도우 10 미만
 regedit에서 다음을 수행한다.
 1. `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Fonts`에서 폰트 목록 확인.
