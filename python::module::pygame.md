@@ -1,12 +1,20 @@
-# 주요 함수
-## init()
-파이게임 모듈을 초기화 한다.
+# 모듈 사용하기
+```
+import pygame
 
-# display
-## display.set_mode((_width, height_))
-width x height 크기의 그래픽 창을 생성한다. 생성한 창에 대한 핸들을 리턴한다.
-display
+pygame.init()
+surface = pygame.display.set_mode((640, 480, pygame.RESIZABLE))
+```
 
-# image
-## image.load(_path_)
-_path_에 있는 이미지를 로드한다. 로드된 이미지를 리턴한다.
+# 이미지 그리기
+```
+import pygame
+
+pygame.init()
+surface = pygame.display.set_mode((640, 480), pygame.RESIZABLE)
+
+image = pygame.image.load("./preview.png")
+surface.blit(image, (0, 0), image.get_rect())
+
+pygame.display.update()
+```
