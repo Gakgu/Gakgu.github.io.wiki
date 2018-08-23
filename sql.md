@@ -3,11 +3,22 @@
 ```
 CREATE DATABASE <database name>
 CREATE TABLE <table name>
-CREATE VIEW <view name>
+CREATE VIEW <view name> AS <SELECT절>
+```
+- DROP
+```
+DROP DATABASE <database name>
+DROP TABLE <table name>
+DROP VIEW <view name>
 ```
 - ALTER
+```
+ALTER TABLE <old table name> RENAME TO <new table name>;
+```
 - TRUNCATE
-- DROP
+```
+TRUNCATE TABLE;
+```
 
 # DML(Data Manipulation Language)
 - SELECT    
