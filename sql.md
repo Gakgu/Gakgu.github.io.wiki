@@ -1,13 +1,25 @@
 # DDL(Data Definition Language)
 - CREATE
+```
+CREATE DATABASE <database name>
+CREATE TABLE <table name>
+CREATE VIEW <view name>
+```
+- ALTER
+- TRUNCATE
+- DROP
 
 # DML(Data Manipulation Language)
 - SELECT    
-`sqlite> SELETE * FROM table;`
+```
+SELETE * FROM table;
+```
 - INSERT    
-`sqlite> INSERT INTO table(name, age) VALUES("gakgu", 29);`
+`INSERT INTO table(name, age) VALUES("gakgu", 29);`
 - UPDATE       
-`sqlite> UPDATE table SET age = 30 WHERE name == "gakgu";`
+`UPDATE table SET age = 30 WHERE name == "gakgu";`
 - DELETE    
-`sqlite> DELETE FROM table where name = gakgu;`
+`DELETE FROM table where name = gakgu;`
 # DCL(Data Control Language)
+- GRANK
+- REVOKE
