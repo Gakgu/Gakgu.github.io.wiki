@@ -18,6 +18,16 @@ $ route del default gw x.x.x.x
 ```
 - network path 추가, 제거
 ```
-route add -net x.x.x.x netmask x.x.x.x gw x.x.x.x
-route del -net x.x.x.x netmask x.x.x.x gw x.x.x.x
+$ route add -net x.x.x.x netmask x.x.x.x gw x.x.x.x
+$ route del -net x.x.x.x netmask x.x.x.x gw x.x.x.x
+```
+or 
+```
+$ route add -net x.x.x.x netmask x.x.x.x 'interface'
+$ route del -net x.x.x.x netmask x.x.x.x 'interface'
+```
+- host path 추가, 제거
+```
+$ route add -host x.x.x.x dev 'interface'
+$ route del -host x.x.x.x dev 'interface'
 ```
