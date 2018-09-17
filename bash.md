@@ -1,5 +1,5 @@
 # bash란?
-쉘 스크립트를 사용할 수 있는 쉘이다.
+쉘의 한 종류.
 
 # 구성 파일
 |file name|location|describe|

@@ -1,5 +1,9 @@
-# Autotools란?
-Makefile을 만들 수 있게 도와주는 GNU build system이다.
+# 정의
+Makefile을 만들 수 있게 도와주는 GNU build system.
+
+
+# 개요
+
 
 # 구성
 - **automake**    
@@ -10,21 +14,28 @@ Makefile을 만들 수 있게 도와주는 GNU build system이다.
     - aclocal
     - autoheader
 
+
 # 사용법
-**1. Makefile.am 작성**
+1. Makefile.am 작성
+
 ```
 $ vim project_dir/Makefile.am
 $ vim project_dir/src/Makefile.am
-...
+......
+
 ```
-**2. configure.ac 작성**
+
+2. configure.ac 작성
+
 ```
 $ autoscan
 $ mv configure.scan configure.ac
 $ vim configure.ac
 ```
-**3. configure 생성**    
-아래에서 `libtoolize`는 공유 라이브러리가 있을 때에만 사용한다.
+
+3. configure 생성    
+아래에서 libtoolize는 공유 라이브러리가 있을 때에만 사용한다.
+
 ```
 $ aclocal
 $ autoheader
@@ -32,32 +43,32 @@ $ libtoolize --automake --copy --force
 $ autoconf
 $ automake --foreign --add-missing --copy
 ```
-**4. 설치**
+
+4. 설치
+
 ```
 $ ./configure
 $ make
 $ make install
 ```
-**※ 명령어 옵션**    
-- automake 옵션
 
-|option|detail|
-|------|------|
-|--foreign|기타 표준 문서들을 작성하지 않아도 된다.|
-|--add-missing|누락된 표준 패키지 파일을 추가시켜준다.|
-|--copy|--add-missing과 함께 사용되며 누락된 표준 패키지 파일을 복사한다. (default is symlink)|
-- configure 옵션
+※ 명령어 옵션    
+- automake 옵션 :    
+    --foreign :    
+        기타 표준 문서들을 작성하지 않아도 된다.|
+    --add-missing :    
+        누락된 표준 패키지 파일을 추가시켜준다.|
+    --copy :    
+        --add-missing과 함께 사용되며 누락된 표준 패키지 파일을 복사한다. (default is symlink)|
 
-|option|detail|
-|------|------|
-|--prefix=_DIRECTORY_|지정한 디렉토리에 설치한다.|
+- configure 옵션 :    
+    --prefix=_DIRECTORY_ :    
+        지정한 디렉토리에 설치한다.
 
 # Makefile.am 문법
-- **최상위 디렉토리의 Makefile.am**
-
-|grammar|detail|
-|-------|------|
-|SUBDIRS = _src lib ..._|지정한 디렉토리에서 Makefile.am 조사한다.|
+## 최상위 디렉토리의 Makefile.am
+- SUBDIRS = dir1 dir2 ... :    
+    지정한 디렉토리에서 Makefile.am 조사한다.
 
 - **소스 디렉토리의 Makefile.am**
 

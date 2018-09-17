@@ -5,7 +5,9 @@ Mac의 패키지 관리자
 ```
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
+
 # 사용법
+
 ```
 // 패키지 설치
 $ brew install <패키지>
