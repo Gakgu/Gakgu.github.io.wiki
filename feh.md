@@ -1,21 +1,16 @@
-### feh란?
-간단한 이미지 뷰어다.
+# 정의
+간단한 리눅스 이미지 뷰어.
 
-### 설치
-```
-$ sudo pacman -S feh
-```
 
-### 바탕화면 설정하기
-```
-$ feh --bg-scale 파일이름
-```
+# 바탕화면 설정하기
 
-### 자동으로 바탕화면 설정하기
-`~/.xinitrc`에서 exec 명령어 전에 다음 내용을 삽입한다.
-```
-feh --bg-scale 파일이름(절대경로)
-```
+    $ feh --bg-scale 파일이름
 
-### 참고
+    
+# 자동으로 바탕화면 설정하기
+~/.xinitrc에서 exec 명령어 전에 다음 내용을 삽입한다.
+
+    feh --bg-scale 파일이름(절대경로)
+
+# 출처 
 [ArchWiki(Feh)](https://wiki.archlinux.org/index.php/feh)
