@@ -8,3 +8,4 @@ yaourt를 사용할 수 없을 때 사용하면 좋다.
     $ git clone https://aur.archlinux.org/aurman.git
     $ cd aurman/
     $ makepkg -si
+

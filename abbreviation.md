@@ -4,19 +4,26 @@ Abbreviation. 약어. IT 업계에서 자주 쓰이는 약어를 모아놓은 �
 
 # IT abbreviation list
 - api :    
-    application programming interface
+  application programming interface
+
 - cin / cout :    
-    c in / c out
+  c in / c out
+
 - dbms :    
-    database management system
+  database management system
+
 - dest :    
-    destination
+  destination
+  
 - gnu :    
-    gnu's not unix
+  gnu's not unix
+
 - src :    
-    source
+  source
+
 - str :    
-    string
+  string
+
 - stdio :    
-    standard input/output
+  standard input/output
 
