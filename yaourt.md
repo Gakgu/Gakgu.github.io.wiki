@@ -5,14 +5,13 @@ arch linux의 aur서버를 이용할 수 있는 패키지 매니저.
 # 개요
 aur 서버를 이용할 수 있는 패키지 매니저 중에서 가장 대중적인 프로그램이다.
 
+
 # 설치 방법
 /etc/pacman.conf의 맨 아랫줄에 다음 내용을 추가한다.
 
-```
-[archlinuxfr]    
-SigLevel = Never    
-Server = http://repo.archlinux.fr/$arch
-```
+    [archlinuxfr]    
+    SigLevel = Never    
+    Server = http://repo.archlinux.fr/$arch
 
 
 # 사용 방법
@@ -21,6 +20,5 @@ Server = http://repo.archlinux.fr/$arch
 ## gpg 오류가 날 경우
 makepkg단계에서 패키지의 키에 문제가 생길 경우 다음과 같은 명령어로 키를 확인하는 작업을 무시할 수 있다.
 
-```
-$ yaourt --m-arg "--skippgpcheck" -S package
-```
+    $ yaourt --m-arg "--skippgpcheck" -S package
+

@@ -8,3 +8,4 @@
     username으로 접속한다. su와 다르게 username의 환경을 가지지 않는다.
 - -E bash :
     bash의 환경을 모두 상속한다.
+

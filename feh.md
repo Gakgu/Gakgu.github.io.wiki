@@ -1,4 +1,4 @@
-# 정의
+# 개요
 간단한 리눅스 이미지 뷰어.
 
 
@@ -12,5 +12,3 @@
 
     feh --bg-scale 파일이름(절대경로)
 
-# 출처 
-[ArchWiki(Feh)](https://wiki.archlinux.org/index.php/feh)
