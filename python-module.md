@@ -46,4 +46,4 @@ os와 관련된 함수를 호출할 수 있는 모듈이다.
 # subprocess
 
     msg = subprocess.run("dir", shell=True, stdout=subprocess.PIPE)
-    print(msg)
+    print(msg.stdout.decode())
