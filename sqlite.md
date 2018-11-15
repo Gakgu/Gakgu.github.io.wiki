@@ -11,7 +11,4 @@
 # 모든 테이블 리스트
 
     sqlite> .tables
-
-or
-
     sqlite> SELECT * FROM sqlite_master;
