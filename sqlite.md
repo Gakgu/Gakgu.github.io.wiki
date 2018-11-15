@@ -7,6 +7,7 @@
     sqlite> .mode column
     sqlite> .headers on
 
+
 # 모든 테이블 리스트
 
     sqlite> .tables
