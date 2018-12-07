@@ -14,7 +14,7 @@
     sqlite> SELECT * FROM sqlite_master;
 
 
-# C++ 예제
+# C++ 과 연동
 컴파일 할 때 sqlite3 라이브러리가 필요하다.
 
     #include <sqlite3.h>
@@ -61,3 +61,20 @@
     
       return 0;
     }
+
+# Python과 연동
+## connect(), commit(), close()
+
+    db = sqlite3.connect("mydata.db")
+    db.commit()
+    db.close()
+
+## cursor()
+cursor는 sqlite db를 핸들링하는 객체다.
+
+    cursor = db.cursor()
+
+## sql 실행하기
+
+    cursor.excute("select * from table") # sql 사용하기
+    cursor.excute("select ? from talbe", ("name")) # sql문 안에 변수로 넣기
