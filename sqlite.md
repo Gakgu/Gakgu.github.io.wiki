@@ -63,6 +63,10 @@
     }
 
 # Python과 연동
+## import
+
+    import sqlite3
+
 ## connect(), commit(), close()
 
     db = sqlite3.connect("mydata.db")
