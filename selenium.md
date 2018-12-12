@@ -36,6 +36,7 @@ chromedriver를 다운받은 후 기본 path에 위치시키거나 위치를 소
     input_id.send_keys("serenad@naver.com")
 
 ## 엔터
+
     from selenium.webdriver.common.keys import Keys
     input_id.send_keys(Keys.ENTER)
 
