@@ -22,8 +22,12 @@ chromedriver를 다운받은 후 기본 path에 위치시키거나 위치를 소
 
     driver.find_element_by_id("id")
     driver.find_elements_by_id("id")
+
     driver.find_element_by_class_name("class name")
     driver.find_elements_by_class_name("class name")
+
+    driver.find_element_by_xpath("//td[@class='title']")
+    driver.find_elements_by_xpath("//td[@class='title']")
 
 ## 글자 쓰기
 
