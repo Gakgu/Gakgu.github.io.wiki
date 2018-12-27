@@ -80,5 +80,5 @@ cursor는 sqlite db를 핸들링하는 객체다.
 
 ## sql 실행하기
 
-    cursor.excute("select * from table") # sql 사용하기
-    cursor.excute("select ? from talbe", ("name")) # sql문 안에 변수로 넣기
+    cursor.execute("select * from table") # sql 사용하기
+    cursor.execute("select ? from talbe", ("name")) # sql문 안에 변수로 넣기
