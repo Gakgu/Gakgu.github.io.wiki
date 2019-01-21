@@ -15,4 +15,6 @@
     - gfx.content.azure.backends = direct2d1.1,cairo
     - gfx.font-rendering.directwrite.enabled = false
     - layout.css.devPixelsPerPx = 1.1
-3. about:config에서 font를 검색 후 Kopub로 변경되어있는 곳에 2번째 폰트로 Literata를 쓴다.(ex>KoPubWorld돋움체_Pro, Literata)
+3. about:config에서 font를 검색 후 Kopub로 변경되어있는 곳에 2번째 폰트로 Literata를 쓴다.
+   - ex> Literata, KoPubWorld돋움체_Pro
+   - ex> Consolas, KoPubWorld돋움체_Pro
