@@ -125,52 +125,53 @@ defaults.pcm.card 0
 # 비디오를 참고해서 진행한 Step by Step
 VirtualBox에서 efi모드를 활성화 했을 때 사용하는 방법
 
-pacman -Syyy
-edit /etc/pacman.d/mirrorlists
-create parition from fdisk
-	fdisk /dev/sda
-	g
-	n
-	enter
-	enter
-	+300M
-	t
-	1
+- pacman -Syyy
+- edit /etc/pacman.d/mirrorlists
+- create parition from fdisk
+  - fdisk /dev/sda
+  - g
+  - n
+  - enter
+  - enter
+  - +300M
+  - t
+  - 1
 	
-	n
-	enter
-	enter
-	+30G
+  - n
+  - enter
+  - enter
+  - +30G
 	
-	n
-	enter
-	enter
-	enter
-	w
+  - n
+  - enter
+  - enter
+  - enter
+  - w
 
-mkfs.fat -F32 /dev/sda1
-mkfs.ext4 /dev/sda2
-mkfs.ext4 /dev/sda3
-mount /dev/sda2 /mnt
-mkdir /mnt/home
-pacstrap -i /mnt base
-mount /dev/sda3 /mnt/home
-arch-chroot /mnt
-pacman -S grub efibootmgr dosfstools openssh os-prober mtools linux-headers linux-lts linux-lts-headers
-vi /etc/locale.gen (en_US UTF-8 UTF-8)
-locale-gen
-vi /etc/ssh/sshd_config (PermitRootLogin prohi... -> PermitRootLogin yes)
-systemctl enable sshd
-passwd
-mkdir /boot/EFI
-mount /dev/sda1 /boot/EFI
-grub-install --target=x86_64-efi --bootloader-id=grub_uefi --recheck
-cp /usr/share/locale/en\@quot/LC_MESSAGES/grub.mo /boot/grub/locale/en.mo
-grub-mkconfig -o /boot/grub/grub.cfg
-	fallocate -l 2G /swapfile
-	chmod 600 /swapfile
-	mkswap /swapfile
-	echo 'swapfile none swap sw 0 0' | tee -a /etc/fstab
-exit
-umount -a
-reboot
+- mkfs.fat -F32 /dev/sda1
+- mkfs.ext4 /dev/sda2
+- mkfs.ext4 /dev/sda3
+- mount /dev/sda2 /mnt
+- mkdir /mnt/home
+- pacstrap -i /mnt base
+- mount /dev/sda3 /mnt/home
+- arch-chroot /mnt
+- pacman -S grub efibootmgr dosfstools openssh os-prober mtools linux-headers linux-lts linux-lts-headers
+- vi /etc/locale.gen (en_US UTF-8 UTF-8)
+- locale-gen
+- vi /etc/ssh/sshd_config (PermitRootLogin prohi... -> PermitRootLogin yes)
+- systemctl enable sshd
+- passwd
+- mkdir /boot/EFI
+- mount /dev/sda1 /boot/EFI
+- grub-install --target=x86_64-efi --bootloader-id=grub_uefi --recheck
+- cp /usr/share/locale/en\@quot/LC_MESSAGES/grub.mo /boot/grub/locale/en.mo
+- grub-mkconfig -o /boot/grub/grub.cfg
+- Swap
+  - fallocate -l 2G /swapfile
+  - chmod 600 /swapfile
+  - mkswap /swapfile
+  - echo 'swapfile none swap sw 0 0' | tee -a /etc/fstab
+- exit
+- umount -a
+- reboot
