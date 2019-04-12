@@ -175,3 +175,8 @@ VirtualBox에서 efi모드를 활성화 했을 때 사용하는 방법
 - exit
 - umount -a
 - reboot
+
+# 버추얼박스 최후의 방법
+1. archlinux vdi파일을 다운받는다
+2. pacman -Sy archlinux-keyring
+3. pacman -Syu
