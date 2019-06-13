@@ -5,7 +5,7 @@
 # grub.cfg
 /etc/default/grub 에서 옵션을 수정할 수 있다.
 
-    GRUB_DEFAULT=0                 # 기본 커널을 설정한다. 커널은 0번부터 시작한다. 
+    GRUB_DEFAULT=0                 # 기본 커널을 설정한다. 커널은 0번부터 시작한다. 다른 커널을 선택하고 싶을 경우 "1>4"를 입력한다.(""포함)
     GRUB_TIMEOUT=-1                # 기본 커널을 부팅하기 전 키보드 입력 대기 시간(초)를 지정한다. -1은 무기한이다.
     GRUB_SAVEDEFAULT=true          # 부팅한 커널을 디폴트 커널로 설정한다. GRUB_DEFAULT=saved와 자주 사용된다.
     GRUB_HIDDEN_TIMEOUT=5          # grub메뉴가 표시되기 전 대기시간을 설정한다.
