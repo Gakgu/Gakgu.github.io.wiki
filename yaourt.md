@@ -36,7 +36,11 @@ makepkg -si
 기본적인 사용 방법은 pacman과 같다.
 
 ## gpg 오류가 날 경우
+### 방법 1
+gpg --recv-keys [key]
+
+### 방법 2
 makepkg단계에서 패키지의 키에 문제가 생길 경우 다음과 같은 명령어로 키를 확인하는 작업을 무시할 수 있다.
 
-    $ yaourt --m-arg "--skippgpcheck" -S package
+    $ yaourt --m-arg "--skippgpcheck" -S [package]
 
