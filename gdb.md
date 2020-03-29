@@ -7,7 +7,26 @@ $ pacman -S gdb
 ```
 
 # 설정
+## 방법1 - GDB Dashboard 사용
 [gdb-dashboard](https://github.com/cyrus-and/gdb-dashboard) 참고
+
+## 방법2 - GDBGUI 사용
+원격으로 디버깅하는 방법이다.
+### Client(Windows)
+- Mingw 설치
+  - mingw32-gdb 설치
+  - mingw32-libgcc 설치
+- GDBGUI 설치
+  - (설치방법1) pip을 이용하여 설치
+  - (설치방법2) 바이너리 설치
+
+실행
+
+### Server(Linux)
+gdb 서버 2000번 포트로 실행
+```
+gdbserver localhost:2000 [file]
+```
 
 # 명령어
 - **실행**
