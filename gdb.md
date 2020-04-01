@@ -79,6 +79,6 @@ $ make && make install
 ## 사용법
 ```
 gdb > dir temp
-gdb > scp -r -p -P 2222 gakgu@localhost:[project path]/* ./temp
+gdb > shell scp -r -p -P 2222 gakgu@localhost:[project path]/* ./temp
 gdb > target remote localhost:2000
 ```
