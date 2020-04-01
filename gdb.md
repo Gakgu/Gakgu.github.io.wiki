@@ -56,3 +56,29 @@ gdbserver localhost:2000 [file]
 디버깅 종료
   - **quit**    
 gdb 종료
+
+# 크로스 디버깅
+## Windows에서 Linux 프로그램 디버깅
+### gdb 크로스 컴파일
+1. 소스 다운  
+https://ftp.gnu.org/gnu/gdb/
+1. msys2 다운 및 설치  
+https://www.msys2.org/
+1. 컴파일러 설치
+  - msys64.exe 실행
+  - pacman -S mingw-w64-x86_64-gcc
+1. autotools 사용
+```
+$ cd [gdb source path]
+$ mkdir -p ./build/mygdb/
+$ cd ./build/mygdb
+$ ../../configure --target=x86_64-arch-linux-gnu CC=x86_64-w64-mingw32-gcc CXX=x86_64-w64-mingw32-g++
+$ make && make install
+```
+
+## 사용법
+```
+gdb > dir temp
+gdb > scp -r -p -P 2222 gakgu@localhost:[project path]/* ./temp
+gdb > target remote localhost:2000
+```
