@@ -49,10 +49,13 @@ if __name__ == '__main__':
 $ sudo pacman -Sy uwsgi uwsgi-plugin-python
 ```
 ## uwsgi.ini 작성
+```
 [uwsgi]
+chdir=/home/gakgu/Http
 socket=/tmp/uwsgi.sock
 plugin=python
 wsgi-file=index.py
+```
 ## nginx.conf 수정
 /etc/nginx/nginx.conf
 ```
