@@ -3,17 +3,17 @@
 
 # 사용법
 ## 기본 형태
-server.py
+index.py
 ```
 from flask import Flask, request
-app = Flask(__name__)
+application = Flask(__name__)
 
-@app.route('/')
+@application .route('/')
 def index():
 	return 'Hello Flask!'
 
 if __name__ == '__main__':
-	app.run()
+	application .run()
 ```
 
 ## 업로드 파일 저장
@@ -25,13 +25,13 @@ client.html
 </form>
 ```
 
-server.py
+index.py
 ```
 from flask import Flask, request
 from werkzeug import secure_filename
-app = Flask(__name__)
+application = Flask(__name__)
 
-@app.route('/upload', methods=['GET', 'POST'])
+@application .route('/upload', methods=['GET', 'POST'])
 def upload():
 	if request.method == 'POST':
 		f = request.files['my_file']
@@ -40,5 +40,29 @@ def upload():
 	return 'Sucess upload!'
 
 if __name__ == '__main__':
-	app.run()
+	application .run()
+```
+
+# Nginx와 연동
+## 플러그인 다운
+```
+$ sudo pacman -Sy uwsgi uwsgi-plugin-python
+```
+## uwsgi.ini 작성
+[uwsgi]
+socket=/tmp/uwsgi.sock
+plugin=python
+wsgi-file=index.py
+## nginx.conf 수정
+/etc/nginx/nginx.conf
+```
+location / { try_files $uri @index; }
+location @index {
+    include uwsgi_params;
+    uwsgi_pass unix:/tmp/uwsgi.sock;
+}
+```
+## 실행
+```
+$ uwsgi --ini uwsgi.ini
 ```
